@@ -1,3 +1,15 @@
+
+
+
+
+Evelyn Cecília
+Pro
+
+
+index-v2
+
+Exportar
+
 <!DOCTYPE html>
 <html lang="pt-BR" class="scroll-smooth">
 <head>
@@ -6,377 +18,1247 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge" />
   <meta name="description" content="Jana Charmisse — Boutique de semijoias e acessórios selecionados com acabamento refinado e atendimento personalizado." />
   <meta name="theme-color" content="#1C1617" />
-  <title id="pageTitle">Jana Charmisse | Semijoias & Acessórios</title>
+
+  <title id="pageTitle">Jana Charmisse | Semijoias &amp; Acessórios</title>
   <link id="siteFavicon" rel="icon" type="image/jpeg" href="https://res.cloudinary.com/oactqmgs/image/upload/v1791057470/jana_logo_site.jpg" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+
   <script>
     tailwind.config = {
       theme: {
         extend: {
           colors: {
             maison: {
-              marfim: '#FAF7F4', areia: '#F3ECE6', noir: '#1C1617', noirSuave: '#2D2325',
-              rose: '#A66871', roseHover: '#8F535C', roseSuave: '#E8D5D8', ouro: '#C49F58',
-              ouroSuave: '#DFC590', borda: 'rgba(28, 22, 23, 0.09)', bordaRose: 'rgba(166, 104, 113, 0.24)',
-              whatsapp: '#1B7F4B', whatsappHover: '#15673C'
+              marfim: '#FAF7F4',
+              areia: '#F3ECE6',
+              noir: '#1C1617',
+              noirSuave: '#2D2325',
+              rose: '#A66871',
+              roseHover: '#8F535C',
+              roseSuave: '#E8D5D8',
+              ouro: '#C49F58',
+              ouroSuave: '#DFC590',
+              borda: 'rgba(28, 22, 23, 0.09)',
+              bordaRose: 'rgba(166, 104, 113, 0.24)',
+              whatsapp: '#1B7F4B',
+              whatsappHover: '#15673C'
             }
           },
-          fontFamily: { sans: ['"Montserrat"', 'sans-serif'], serif: ['"Cormorant Garamond"', 'Georgia', 'serif'] }
+          fontFamily: {
+            sans: ['"Montserrat"', 'sans-serif'],
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif']
+          },
+          boxShadow: {
+            'editorial': '0 22px 54px -24px rgba(28, 22, 23, 0.18)',
+            'card': '0 10px 30px -18px rgba(28, 22, 23, 0.12)',
+            'elevado': '0 28px 68px -20px rgba(28, 22, 23, 0.28)'
+          }
         }
       }
     };
   </script>
+
   <style>
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
-    html, body { width: 100%; max-width: 100%; overflow-x: clip; background-color: #FAF7F4; color: #1C1617; }
-    body { padding-bottom: 94px; }
+    html, body {
+      width: 100%; max-width: 100%; overflow-x: clip;
+      background-color: #FAF7F4; color: #1C1617;
+      -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+    }
+    body {
+      background-image:
+        radial-gradient(circle at 8% 3%, rgba(232, 213, 216, 0.32) 0%, transparent 36%),
+        radial-gradient(circle at 92% 16%, rgba(196, 159, 88, 0.10) 0%, transparent 32%);
+      padding-bottom: 94px;
+    }
     @media (min-width: 1024px) { body { padding-bottom: 0; } }
-    .surface-boutique { background: #FFFFFF; border: 1px solid rgba(28, 22, 23, 0.075); }
+    :focus-visible { outline: 2px solid #A66871; outline-offset: 2px; }
+    .surface-boutique {
+      background: #FFFFFF; border: 1px solid rgba(28, 22, 23, 0.075);
+      box-shadow: 0 12px 32px -22px rgba(28, 22, 23, 0.12);
+      transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease, border-color 0.28s ease;
+    }
+    .product-card:hover { transform: translateY(-4px); border-color: rgba(166, 104, 113, 0.34); box-shadow: 0 24px 48px -24px rgba(28, 22, 23, 0.18); }
+    .btn-refined { transition: transform 0.16s ease, background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease, opacity 0.2s ease; }
+    .btn-refined:active { transform: scale(0.97); }
+    .btn-refined:disabled { opacity: 0.65; cursor: not-allowed; }
+    .badge-topo-btn { position: absolute; top: -8px; right: -6px; z-index: 40; pointer-events: none; box-shadow: 0 4px 10px rgba(28, 22, 23, 0.22); }
+    @keyframes pulseHeart { 0% { transform: scale(1); } 45% { transform: scale(1.3); } 100% { transform: scale(1); } }
+    .anim-heart { animation: pulseHeart 0.36s cubic-bezier(0.22, 1, 0.36, 1); }
+    @keyframes cartBump { 0% { transform: scale(1); } 40% { transform: scale(1.24); } 100% { transform: scale(1); } }
+    .anim-cart { animation: cartBump 0.38s cubic-bezier(0.22, 1, 0.36, 1); }
+    @keyframes fadeUpIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    .anim-card-in { animation: fadeUpIn 0.36s ease both; }
+    @keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+    .skeleton { background: linear-gradient(90deg, #F3ECE6 25%, #FAF7F4 50%, #F3ECE6 75%); background-size: 200% 100%; animation: shimmer 1.5s infinite linear; }
+    @keyframes shakeField { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-4px); } 75% { transform: translateX(4px); } }
+    .campo-erro { border-color: #B91C1C !important; background-color: #FEF2F2 !important; box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.12) !important; animation: shakeField 0.3s ease; }
+    .erro-campo-msg { color: #B91C1C; font-size: 11px; font-weight: 500; margin-top: 5px; display: flex; align-items: center; gap: 5px; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
-    .safe-bottom { padding-bottom: max(0.65rem, env(safe-area-inset-bottom)); }
-    #starSelector i { color: #DDD5D0; cursor: pointer; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .custom-scroll::-webkit-scrollbar { width: 5px; height: 5px; }
+    .custom-scroll::-webkit-scrollbar-thumb { background: rgba(166, 104, 113, 0.35); border-radius: 9999px; }
+    #starSelector i { color: #DDD5D0; cursor: pointer; transition: transform 0.15s ease, color 0.15s ease; }
     #starSelector i.active { color: #C49F58; }
+    #starSelector i:hover { transform: scale(1.16); }
+    img { -webkit-user-drag: none; user-select: none; }
+    .safe-bottom { padding-bottom: max(0.65rem, env(safe-area-inset-bottom)); }
   </style>
 </head>
-<body class="font-sans antialiased">
-  <div id="containerNotificacoes" aria-live="polite" class="fixed top-5 right-5 z-[260] flex flex-col gap-2 w-[92vw] sm:w-80 pointer-events-none"></div>
+<body class="font-sans antialiased selection:bg-maison-rose selection:text-white">
 
-  <div id="barraAvisoTopo" class="hidden bg-maison-noir text-white/90 text-[11px] py-2.5 px-4 text-center">
-    <span id="topAviso"></span>
+  <div id="containerNotificacoes" aria-live="polite"
+       class="fixed top-5 left-1/2 -translate-x-1/2 sm:left-auto sm:translate-x-0 sm:right-6 z-[260] flex flex-col gap-2.5 pointer-events-none w-[92vw] sm:w-80"></div>
+
+  <div id="barraAvisoTopo" class="hidden bg-maison-noir text-white/90 text-[10px] sm:text-[11px] py-2.5 px-4 text-center relative z-50 border-b border-white/10">
+    <div class="max-w-7xl mx-auto flex items-center justify-center gap-2.5 font-medium uppercase tracking-[0.2em]">
+      <span class="w-1.5 h-1.5 rotate-45 bg-maison-ouro inline-block shrink-0"></span>
+      <span id="topAviso" class="truncate"></span>
+      <span class="w-1.5 h-1.5 rotate-45 bg-maison-ouro inline-block shrink-0"></span>
+    </div>
   </div>
 
-  <header class="sticky top-0 z-[70] bg-white/90 backdrop-blur-xl border-b border-maison-borda">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-3">
-      <a href="#inicio" class="flex items-center gap-3 min-w-0">
-        <img data-config="logo" src="https://res.cloudinary.com/oactqmgs/image/upload/v1791057470/jana_logo_site.jpg" alt="Logo" class="w-11 h-11 rounded-full object-cover border border-maison-ouro/45" />
+  <header class="sticky top-0 z-[70] bg-white/92 backdrop-blur-xl border-b border-maison-borda overflow-visible transition-shadow">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between gap-3 overflow-visible">
+      <a href="#inicio" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;" class="flex items-center gap-3 group min-w-0">
+        <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-white flex items-center justify-center overflow-hidden border border-maison-ouro/45 p-0.5 shrink-0 shadow-sm group-hover:border-maison-rose transition">
+          <img data-config="logo" src="https://res.cloudinary.com/oactqmgs/image/upload/v1791057470/jana_logo_site.jpg"
+               onerror="this.onerror=null;this.src='https://placehold.co/120x120/FAF7F4/A66871?text=JC';"
+               alt="Logo Jana Charmisse" class="w-full h-full object-cover rounded-full" />
+        </div>
         <div class="min-w-0">
-          <span id="brandTitle" class="font-serif text-2xl font-semibold block leading-none truncate">Jana Charmisse</span>
-          <span id="brandSlogan" class="text-[10px] uppercase tracking-[0.22em] text-maison-rose block mt-1 truncate">Sua essência em evidência</span>
+          <span id="brandTitle" class="font-serif text-xl sm:text-2xl font-semibold text-maison-noir tracking-[0.06em] block leading-none truncate">Jana Charmisse</span>
+          <span id="brandSlogan" class="text-[9px] sm:text-[10px] font-medium uppercase tracking-[0.24em] text-maison-rose block mt-1 truncate">Sua essência em evidência</span>
         </div>
       </a>
-      <div class="flex items-center gap-2.5">
-        <button type="button" onclick="abrirModalCadastro()" class="h-10 px-3.5 rounded-full bg-maison-marfim border border-maison-borda text-xs font-semibold flex items-center gap-2">
-          <i class="far fa-user"></i><span id="navUserGreeting" class="hidden md:inline">Minha Conta</span>
-        </button>
-        <button type="button" onclick="filtrarFavoritosTopo()" class="relative w-10 h-10 rounded-full bg-maison-marfim border border-maison-borda flex items-center justify-center">
-          <i class="far fa-heart"></i><span id="favCountBadge" class="hidden absolute -top-1.5 -right-1.5 min-w-[19px] h-[19px] px-1 rounded-full bg-maison-rose text-white text-[10px] font-bold items-center justify-center">0</span>
-        </button>
-        <button type="button" onclick="toggleCart()" class="relative h-10 px-4 rounded-full bg-maison-noir text-white text-xs font-semibold flex items-center gap-2">
-          <i class="fas fa-bag-shopping"></i><span class="hidden sm:inline">Sacola</span>
-          <span id="cartCount" class="ml-0.5 px-1.5 py-0.5 rounded-full bg-maison-ouro text-white text-[10px] font-bold">0</span>
-        </button>
+
+      <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-8 text-[11px] font-semibold uppercase tracking-[0.18em] text-maison-noir/75">
+        <a href="#colecoes" class="hover:text-maison-rose transition relative py-1">Coleção</a>
+        <a href="#sobre" class="hover:text-maison-rose transition relative py-1">A Marca</a>
+        <a href="#redes" class="hover:text-maison-rose transition relative py-1">Atendimento</a>
+        <a id="linkInstagramNav" data-config="instagram" data-display="inline-flex" href="#" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-1.5 text-maison-noir/80 hover:text-maison-rose transition">
+          <i class="fab fa-instagram text-xs text-maison-rose"></i> Instagram
+        </a>
+        <a id="linkShopee" data-config="shopee" data-display="inline-flex" href="#" target="_blank" rel="noopener noreferrer" class="hidden items-center gap-1.5 text-maison-noir/80 hover:text-maison-rose transition">
+          <i class="fas fa-store text-[10px] text-maison-ouro"></i> Shopee
+        </a>
+      </nav>
+
+      <div class="flex items-center gap-2.5 sm:gap-3 pt-1.5 pr-1 shrink-0 overflow-visible">
+        <div class="relative overflow-visible">
+          <button type="button" onclick="abrirModalCadastro()" title="Minha Conta" aria-label="Minha Conta"
+            class="btn-refined h-10 px-2.5 sm:px-4 rounded-full bg-maison-marfim hover:bg-maison-areia border border-maison-borda text-maison-noir flex items-center gap-2">
+            <span id="navAvatarIcon" class="w-6 h-6 rounded-full bg-white border border-maison-borda flex items-center justify-center text-[10px] font-bold text-maison-noir shrink-0">
+              <i class="far fa-user"></i>
+            </span>
+            <span id="navUserGreeting" class="hidden md:inline text-[11px] font-semibold tracking-wide text-maison-noir max-w-[115px] truncate">Minha Conta</span>
+          </button>
+          <span id="userStatusDot" class="hidden badge-topo-btn w-4 h-4 rounded-full bg-emerald-600 text-white text-[8px] items-center justify-center border-2 border-white">
+            <i class="fas fa-check"></i>
+          </span>
+        </div>
+
+        <div class="relative overflow-visible">
+          <button type="button" onclick="filtrarFavoritosTopo()" title="Lista de Desejos" aria-label="Lista de Desejos"
+            class="btn-refined w-10 h-10 rounded-full bg-maison-marfim hover:bg-maison-areia border border-maison-borda flex items-center justify-center">
+            <i class="far fa-heart text-sm text-maison-noir"></i>
+          </button>
+          <span id="favCountBadge" class="hidden badge-topo-btn min-w-[20px] h-[20px] px-1 rounded-full bg-maison-rose text-white text-[10px] font-bold items-center justify-center border-2 border-white">0</span>
+        </div>
+
+        <div class="relative overflow-visible">
+          <button type="button" id="btnSacolaTopo" onclick="toggleCart()" title="Sacola de Compras" aria-label="Sacola de Compras"
+            class="btn-refined h-10 px-3.5 sm:px-4 rounded-full bg-maison-noir hover:bg-maison-rose text-white flex items-center gap-2 shadow-sm">
+            <i class="fas fa-bag-shopping text-xs"></i>
+            <span class="hidden sm:inline text-[10px] font-semibold uppercase tracking-[0.16em]">Sacola</span>
+          </button>
+          <span id="cartCount" class="badge-topo-btn min-w-[21px] h-[21px] px-1 rounded-full bg-maison-ouro text-white text-[10px] font-bold flex items-center justify-center border-2 border-white">0</span>
+        </div>
       </div>
     </div>
   </header>
 
-  <section id="inicio" class="pt-6 pb-4 px-4 max-w-7xl mx-auto">
-    <div class="rounded-[2rem] overflow-hidden bg-maison-noir text-white grid grid-cols-1 md:grid-cols-12">
-      <div id="heroTextoCol" class="md:col-span-7 p-8 sm:p-12 space-y-4">
-        <span id="heroEyebrow" class="text-[11px] uppercase tracking-[0.25em] text-maison-ouro">Curadoria Exclusiva</span>
-        <h1 id="heroTitulo" class="font-serif text-4xl sm:text-5xl leading-tight">A elegância atemporal que <em class="italic text-maison-roseSuave">conta a sua história</em></h1>
-        <p id="heroSubtitulo" class="text-xs sm:text-sm text-white/75">Semijoias selecionadas com acabamento refinado e atendimento personalizado.</p>
-        <a href="#colecoes" class="inline-flex items-center gap-2 bg-white text-maison-noir px-6 py-3 rounded-full text-xs font-semibold uppercase tracking-wider">Explorar Coleção</a>
+  <div class="border-b border-maison-borda bg-white/80 backdrop-blur-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-3 text-[11px]">
+      <button type="button" onclick="abrirModalCadastro()" class="flex items-center gap-2 text-left min-w-0 group">
+        <i class="far fa-address-card text-maison-rose text-xs shrink-0"></i>
+        <span id="barraEnderecoTexto" class="font-medium text-maison-noir/80 group-hover:text-maison-rose transition truncate">Cadastre seu perfil para agilizar seus pedidos</span>
+        <i class="fas fa-chevron-right text-[9px] text-maison-rose/70 shrink-0 group-hover:translate-x-0.5 transition"></i>
+      </button>
+      <a data-config="whatsapp" data-display="inline-flex" href="#" target="_blank" rel="noopener noreferrer"
+         class="hidden items-center gap-1.5 text-[10px] font-semibold uppercase tracking-[0.14em] text-maison-noir/70 hover:text-maison-whatsapp transition shrink-0">
+        <i class="fab fa-whatsapp text-maison-whatsapp text-xs"></i>
+        <span class="hidden sm:inline">Atendimento Personalizado</span>
+      </a>
+    </div>
+  </div>
+
+  <!-- HERO BANNER EDITORIAL -->
+  <section id="inicio" class="pt-5 sm:pt-8 pb-5 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div id="containerBannerDinamico" class="rounded-[1.75rem] sm:rounded-[2.25rem] overflow-hidden bg-maison-noir text-white shadow-editorial border border-maison-borda relative">
+      <div class="pointer-events-none absolute -top-24 -left-24 w-72 h-72 rounded-full bg-maison-rose/15 blur-3xl"></div>
+      <div class="pointer-events-none absolute -bottom-24 right-1/3 w-64 h-64 rounded-full bg-maison-ouro/10 blur-3xl"></div>
+      <div class="grid grid-cols-1 md:grid-cols-12 items-stretch relative z-10">
+        <div id="heroTextoCol" class="md:col-span-7 p-7 sm:p-12 lg:p-16 flex flex-col justify-center space-y-5 text-center md:text-left">
+          <div class="inline-flex items-center justify-center md:justify-start gap-2.5">
+            <span class="w-8 h-px bg-maison-ouro/80"></span>
+            <span id="heroEyebrow" class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.26em] text-maison-ouro">Curadoria Exclusiva</span>
+          </div>
+          <h1 id="heroTitulo" class="font-serif text-3xl sm:text-5xl lg:text-[3.4rem] font-medium leading-[1.06] tracking-tight text-white">
+            A elegância atemporal que <em class="italic text-maison-roseSuave font-normal">conta a sua história</em>
+          </h1>
+          <p id="heroSubtitulo" class="text-xs sm:text-sm text-white/75 font-light max-w-lg mx-auto md:mx-0 leading-relaxed">
+            Semijoias selecionadas com acabamento refinado para acompanhar cada ocasião com sofisticação, leveza e atendimento exclusivo.
+          </p>
+          <div class="pt-2 flex flex-wrap justify-center md:justify-start gap-3">
+            <a href="#colecoes" class="btn-refined bg-white hover:bg-maison-areia text-maison-noir font-semibold px-7 py-3.5 rounded-full text-[11px] uppercase tracking-[0.18em] shadow-md inline-flex items-center gap-2.5">
+              <span>Explorar Coleção</span>
+              <i class="fas fa-arrow-right text-[10px] text-maison-rose"></i>
+            </a>
+            <a data-config="whatsapp" data-display="inline-flex" href="#" target="_blank" rel="noopener noreferrer"
+               class="hidden btn-refined bg-white/5 hover:bg-white/15 text-white border border-white/25 font-medium px-6 py-3.5 rounded-full text-[11px] uppercase tracking-[0.16em] items-center gap-2 backdrop-blur-sm">
+              <i class="fab fa-whatsapp text-emerald-400 text-sm"></i>
+              <span>Atendimento WhatsApp</span>
+            </a>
+          </div>
+        </div>
+        <div id="heroMidiaCol" class="hidden md:col-span-5 relative min-h-[290px] sm:min-h-[360px] lg:min-h-[460px] w-full bg-maison-noirSuave overflow-hidden">
+          <div id="heroSlidesTrack" class="relative w-full h-full min-h-[290px] sm:min-h-[360px] lg:min-h-[460px]"></div>
+          <div class="absolute inset-0 bg-gradient-to-t from-maison-noir/45 via-transparent to-transparent pointer-events-none z-10"></div>
+          <button type="button" id="heroPrevBtn" onclick="moverBanner(-1)" aria-label="Banner anterior" class="hidden absolute left-3 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-maison-noir/65 hover:bg-maison-noir text-white border border-white/15 items-center justify-center transition">
+            <i class="fas fa-chevron-left text-xs"></i>
+          </button>
+          <button type="button" id="heroNextBtn" onclick="moverBanner(1)" aria-label="Próximo banner" class="hidden absolute right-3 top-1/2 -translate-y-1/2 z-20 w-9 h-9 rounded-full bg-maison-noir/65 hover:bg-maison-noir text-white border border-white/15 items-center justify-center transition">
+            <i class="fas fa-chevron-right text-xs"></i>
+          </button>
+          <div id="heroSlidesDots" class="hidden absolute bottom-4 right-4 z-20 flex gap-2 bg-maison-noir/55 backdrop-blur-sm px-3 py-1.5 rounded-full border border-white/15"></div>
+        </div>
       </div>
-      <div id="heroMidiaCol" class="hidden md:col-span-5 relative min-h-[280px]"><div id="heroSlidesTrack" class="relative w-full h-full"></div></div>
+    </div>
+
+    <div class="grid grid-cols-3 gap-2 sm:gap-4 mt-4 max-w-4xl mx-auto">
+      <div class="bg-white/80 border border-maison-borda rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2.5 text-center sm:text-left">
+        <i class="far fa-gem text-maison-ouro text-xs sm:text-sm"></i>
+        <span class="text-[9px] sm:text-[11px] font-medium text-maison-noir/80 leading-tight">Curadoria Refinada</span>
+      </div>
+      <div class="bg-white/80 border border-maison-borda rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2.5 text-center sm:text-left">
+        <i class="fab fa-whatsapp text-maison-whatsapp text-xs sm:text-sm"></i>
+        <span class="text-[9px] sm:text-[11px] font-medium text-maison-noir/80 leading-tight">Pedido Personalizado</span>
+      </div>
+      <div class="bg-white/80 border border-maison-borda rounded-2xl px-3 py-2.5 sm:px-4 sm:py-3 flex flex-col sm:flex-row items-center justify-center gap-1.5 sm:gap-2.5 text-center sm:text-left">
+        <i class="fas fa-shield-heart text-maison-rose text-xs sm:text-sm"></i>
+        <span class="text-[9px] sm:text-[11px] font-medium text-maison-noir/80 leading-tight">Atendimento Seguro</span>
+      </div>
     </div>
   </section>
 
-  <section id="colecoes" class="py-8 px-4 max-w-7xl mx-auto">
-    <div class="surface-boutique p-4 rounded-3xl mb-6 space-y-4">
-      <input type="text" id="campoBusca" oninput="aplicarFiltros()" placeholder="Pesquisar por peça ou categoria..." class="w-full px-4 py-3 rounded-full bg-maison-marfim border border-maison-borda text-xs sm:text-sm" />
-      <div id="categoryCircles" class="flex gap-4 overflow-x-auto no-scrollbar py-1"></div>
+  <!-- VITRINE / CATÁLOGO -->
+  <section id="colecoes" class="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24">
+    <div class="text-center max-w-xl mx-auto mb-8">
+      <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.28em] text-maison-rose block mb-1.5">Nossa Vitrine</span>
+      <h2 class="font-serif text-3xl sm:text-5xl font-medium text-maison-noir tracking-tight">Catálogo Selecionado</h2>
+      <div class="w-12 h-px bg-maison-ouro/70 mx-auto mt-4"></div>
     </div>
-    <div class="flex justify-between items-center mb-4 text-xs">
-      <span id="contadorResultados" class="text-gray-500 uppercase tracking-wider">Carregando...</span>
-      <select id="selectOrdenacao" onchange="aplicarFiltros()" class="px-3 py-2 rounded-full bg-white border border-maison-borda">
-        <option value="padrao">Curadoria</option><option value="menor_preco">Menor Valor</option><option value="maior_preco">Maior Valor</option><option value="avaliacoes">Mais Avaliadas</option>
-      </select>
+
+    <div class="surface-boutique p-4 sm:p-6 rounded-[1.75rem] mb-6 max-w-4xl mx-auto">
+      <div class="relative mb-5">
+        <i class="fas fa-search absolute left-4 top-1/2 -translate-y-1/2 text-maison-rose/80 text-xs pointer-events-none"></i>
+        <input type="text" id="campoBusca" oninput="filtrarProdutos()" placeholder="Pesquisar por peça, banho ou categoria..." aria-label="Pesquisar no catálogo"
+               class="w-full pl-11 pr-10 py-3 rounded-full bg-maison-marfim border border-maison-borda text-xs sm:text-sm text-maison-noir placeholder-gray-400 focus:outline-none focus:bg-white focus:border-maison-rose transition" />
+        <button type="button" id="btnLimparBusca" onclick="limparBusca()" aria-label="Limpar busca" class="hidden absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-maison-noir p-1">
+          <i class="fas fa-times-circle text-sm"></i>
+        </button>
+      </div>
+      <div id="categoryCircles" class="flex justify-start sm:justify-center gap-4 sm:gap-7 overflow-x-auto no-scrollbar py-1 px-1"></div>
     </div>
-    <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4"></div>
-    <div id="semResultados" class="hidden text-center py-12 text-xs text-gray-500">Nenhuma peça encontrada.</div>
+
+    <div id="barraFiltrosAtivos" class="hidden flex-wrap items-center justify-center gap-2 mb-6"></div>
+
+    <div class="flex flex-wrap justify-between items-center gap-3 mb-6 px-1">
+      <p id="contadorResultados" class="text-[11px] text-gray-500 font-medium uppercase tracking-[0.16em]">Carregando catálogo...</p>
+      <div class="flex items-center gap-2.5 ml-auto">
+        <label for="selectOrdenacao" class="text-[10px] font-semibold uppercase tracking-[0.16em] text-gray-400">Ordenar</label>
+        <select id="selectOrdenacao" onchange="aplicarFiltros()" class="bg-white border border-maison-borda rounded-full px-4 py-2 text-xs font-medium text-maison-noir focus:outline-none focus:border-maison-rose cursor-pointer">
+          <option value="padrao">Curadoria da Casa</option>
+          <option value="destaques">Destaques</option>
+          <option value="menor_preco">Menor Valor</option>
+          <option value="maior_preco">Maior Valor</option>
+          <option value="avaliacoes">Mais Avaliadas</option>
+        </select>
+      </div>
+    </div>
+
+    <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3.5 sm:gap-6">
+      <div class="surface-boutique p-3.5 rounded-[1.5rem]"><div class="aspect-[4/5] rounded-2xl skeleton mb-3"></div><div class="h-4 skeleton rounded w-3/4 mb-2"></div><div class="h-9 skeleton rounded-full"></div></div>
+      <div class="surface-boutique p-3.5 rounded-[1.5rem]"><div class="aspect-[4/5] rounded-2xl skeleton mb-3"></div><div class="h-4 skeleton rounded w-3/4 mb-2"></div><div class="h-9 skeleton rounded-full"></div></div>
+      <div class="hidden md:block surface-boutique p-3.5 rounded-[1.5rem]"><div class="aspect-[4/5] rounded-2xl skeleton mb-3"></div><div class="h-4 skeleton rounded w-3/4 mb-2"></div><div class="h-9 skeleton rounded-full"></div></div>
+      <div class="hidden lg:block surface-boutique p-3.5 rounded-[1.5rem]"><div class="aspect-[4/5] rounded-2xl skeleton mb-3"></div><div class="h-4 skeleton rounded w-3/4 mb-2"></div><div class="h-9 skeleton rounded-full"></div></div>
+    </div>
+
+    <div id="semResultados" class="hidden text-center py-14 px-6 surface-boutique rounded-[2rem] my-8 max-w-md mx-auto">
+      <div class="w-12 h-12 rounded-full bg-maison-marfim text-maison-rose flex items-center justify-center mx-auto text-lg mb-3 border border-maison-borda"><i class="far fa-gem"></i></div>
+      <h3 class="font-serif text-2xl font-medium text-maison-noir mb-1">Nenhuma peça localizada</h3>
+      <p class="text-xs text-gray-500 mb-5 leading-relaxed">Ajuste os filtros aplicados ou explore nossa coleção completa.</p>
+      <button type="button" onclick="limparBusca()" class="btn-refined bg-maison-noir hover:bg-maison-rose text-white px-7 py-3 rounded-full text-[11px] font-semibold uppercase tracking-[0.18em]">Exibir Coleção Completa</button>
+    </div>
   </section>
 
-  <footer class="bg-maison-noir text-white py-10 px-6 mt-10 rounded-t-[2rem]">
-    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4 text-xs">
-      <span class="footer-brand-name font-serif text-xl">Jana Charmisse</span>
-      <div class="flex gap-5">
-        <button type="button" onclick="abrirPolitica('trocas')" class="hover:underline">Trocas</button>
-        <button type="button" onclick="abrirPolitica('privacidade')" class="hover:underline">Privacidade (LGPD)</button>
-        <button type="button" onclick="abrirPolitica('termos')" class="hover:underline">Cuidados</button>
+  <!-- SEÇÃO EDITORIAL -->
+  <section id="secaoEditorial" class="hidden py-6 sm:py-10 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+    <div class="surface-boutique rounded-[2rem] overflow-hidden grid grid-cols-1 md:grid-cols-12 items-stretch">
+      <div class="md:col-span-5 h-72 sm:h-80 md:h-auto bg-maison-areia overflow-hidden">
+        <img id="imgSplitBanner" src="" alt="Editorial Jana Charmisse" class="w-full h-full object-cover" loading="lazy" />
       </div>
-      <span class="text-white/50">© <span id="anoAtualFooter">2026</span></span>
+      <div class="md:col-span-7 p-7 sm:p-12 lg:p-14 flex flex-col justify-center space-y-4 text-center md:text-left">
+        <span class="text-[10px] font-semibold uppercase tracking-[0.26em] text-maison-rose">Essência &amp; Acabamento</span>
+        <h2 id="editorialTitulo" class="font-serif text-3xl sm:text-4xl font-medium text-maison-noir leading-tight">Detalhes que transformam presença em assinatura</h2>
+        <p id="editorialTexto" class="text-xs sm:text-sm text-gray-600 font-light leading-relaxed max-w-xl mx-auto md:mx-0">Cada peça da nossa vitrine é escolhida criteriosamente para unir brilho duradouro, conforto e delicadeza em combinações versáteis.</p>
+        <div class="pt-2">
+          <a href="#colecoes" class="btn-refined inline-flex items-center gap-2.5 border border-maison-noir text-maison-noir hover:bg-maison-noir hover:text-white px-7 py-3 rounded-full text-[11px] font-semibold uppercase tracking-[0.18em]">
+            <span>Descobrir Peças</span><i class="fas fa-arrow-right text-[10px]"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE A MARCA -->
+  <section id="sobre" class="py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto scroll-mt-24">
+    <div class="surface-boutique rounded-[2rem] p-6 sm:p-12">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div id="wrapImgSobreJana" class="hidden lg:col-span-4">
+          <div class="rounded-[1.75rem] overflow-hidden border border-maison-borda shadow-editorial aspect-[4/5] max-w-xs mx-auto bg-maison-areia">
+            <img id="imgSobreJana" data-config="imagem-sobre" src="" alt="Sobre a Marca" class="w-full h-full object-cover" loading="lazy" />
+          </div>
+        </div>
+        <div id="wrapTextoSobreJana" class="lg:col-span-12 space-y-6">
+          <div class="text-center lg:text-left">
+            <span class="text-[10px] font-semibold uppercase tracking-[0.26em] text-maison-rose block mb-1">Compromisso com Você</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-maison-noir">Padrão de excelência em cada etapa</h2>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
+            <div id="cardGarantiaSobre" class="hidden bg-maison-marfim border border-maison-borda rounded-2xl p-5 space-y-2.5">
+              <div class="w-10 h-10 rounded-full bg-white text-maison-ouro border border-maison-borda flex items-center justify-center text-sm shadow-sm"><i class="fas fa-award"></i></div>
+              <h3 class="font-serif font-semibold text-lg text-maison-noir">Garantia</h3>
+              <p id="txtGarantiaSobre" class="text-xs text-gray-600 leading-relaxed"></p>
+            </div>
+            <div id="cardTrocasSobre" class="hidden bg-maison-marfim border border-maison-borda rounded-2xl p-5 space-y-2.5">
+              <div class="w-10 h-10 rounded-full bg-white text-maison-rose border border-maison-borda flex items-center justify-center text-sm shadow-sm"><i class="fas fa-rotate-left"></i></div>
+              <h3 class="font-serif font-semibold text-lg text-maison-noir">Política de Trocas</h3>
+              <p id="txtTrocasSobre" class="text-xs text-gray-600 leading-relaxed"></p>
+            </div>
+            <div class="bg-maison-marfim border border-maison-borda rounded-2xl p-5 space-y-2.5">
+              <div class="w-10 h-10 rounded-full bg-white text-maison-whatsapp border border-maison-borda flex items-center justify-center text-sm shadow-sm"><i class="fab fa-whatsapp"></i></div>
+              <h3 class="font-serif font-semibold text-lg text-maison-noir">Atendimento Exclusivo</h3>
+              <p class="text-xs text-gray-600 leading-relaxed">Acompanhamento individual do pedido à entrega diretamente pelo nosso canal oficial no WhatsApp.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CANAIS OFICIAIS -->
+  <section id="redes" class="hidden py-8 sm:py-12 px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto scroll-mt-24">
+    <div class="surface-boutique p-7 sm:p-12 rounded-[2rem] text-center">
+      <span class="text-[10px] font-semibold uppercase tracking-[0.26em] text-maison-rose block mb-1">Canais Oficiais</span>
+      <h2 class="font-serif text-3xl sm:text-4xl font-medium text-maison-noir mb-2">Atendimento &amp; Relacionamento</h2>
+      <p class="text-xs sm:text-sm text-gray-500 font-light max-w-md mx-auto mb-7">Nossa equipe está à disposição para esclarecer dúvidas, enviar imagens detalhadas e auxiliar na escolha da peça ideal.</p>
+      <div class="flex flex-wrap justify-center gap-4 max-w-3xl mx-auto">
+        <a id="whatsappBtn" data-config="whatsapp" data-display="flex" href="#" target="_blank" rel="noopener noreferrer" class="hidden flex-1 min-w-[240px] surface-boutique product-card p-5 rounded-2xl items-center gap-4 text-left">
+          <div class="w-12 h-12 rounded-full bg-emerald-50 text-maison-whatsapp border border-emerald-100 flex items-center justify-center text-xl shrink-0"><i class="fab fa-whatsapp"></i></div>
+          <div><h3 class="font-serif font-semibold text-lg text-maison-noir">WhatsApp Oficial</h3><p class="text-xs text-gray-500">Consultoria e pedidos personalizados</p></div>
+        </a>
+        <a id="instagramBtn" data-config="instagram" data-display="flex" href="#" target="_blank" rel="noopener noreferrer" class="hidden flex-1 min-w-[240px] surface-boutique product-card p-5 rounded-2xl items-center gap-4 text-left">
+          <div class="w-12 h-12 rounded-full bg-rose-50 text-maison-rose border border-rose-100 flex items-center justify-center text-xl shrink-0"><i class="fab fa-instagram"></i></div>
+          <div><h3 class="font-serif font-semibold text-lg text-maison-noir">Instagram Oficial</h3><p class="text-xs text-gray-500">Novidades, inspirações e lançamentos</p></div>
+        </a>
+        <a id="shopeeBtn" data-config="shopee" data-display="flex" href="#" target="_blank" rel="noopener noreferrer" class="hidden flex-1 min-w-[240px] surface-boutique product-card p-5 rounded-2xl items-center gap-4 text-left">
+          <div class="w-12 h-12 rounded-full bg-maison-marfim text-maison-ouro border border-maison-borda flex items-center justify-center text-lg shrink-0"><i class="fas fa-store"></i></div>
+          <div><h3 class="font-serif font-semibold text-lg text-maison-noir">Loja Oficial Shopee</h3><p class="text-xs text-gray-500">Acesse também nosso catálogo parceiro</p></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-maison-noir text-white pt-12 pb-28 lg:pb-10 rounded-t-[2rem] mt-8 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-6 text-center md:text-left">
+        <div class="flex items-center gap-3.5">
+          <div class="w-11 h-11 rounded-full bg-white p-0.5 overflow-hidden border border-maison-ouro/60 shrink-0">
+            <img data-config="logo" src="https://res.cloudinary.com/oactqmgs/image/upload/v1791057470/jana_logo_site.jpg"
+                 onerror="this.onerror=null;this.src='https://placehold.co/120x120/FAF7F4/A66871?text=JC';"
+                 alt="Logo" class="w-full h-full object-cover rounded-full" />
+          </div>
+          <div>
+            <h3 class="font-serif text-xl font-semibold tracking-wide footer-brand-name">Jana Charmisse</h3>
+            <span class="text-[11px] text-white/50">© <span id="anoAtualFooter">2026</span> Todos os direitos reservados</span>
+          </div>
+        </div>
+        <div class="flex flex-wrap justify-center gap-6 text-[10px] font-semibold uppercase tracking-[0.18em] text-white/70">
+          <button type="button" onclick="abrirPolitica('trocas')" class="hover:text-white transition">Trocas e Garantias</button>
+          <button type="button" onclick="abrirPolitica('privacidade')" class="hover:text-white transition">Privacidade (LGPD)</button>
+          <button type="button" onclick="abrirPolitica('termos')" class="hover:text-white transition">Cuidados com as Peças</button>
+        </div>
+      </div>
+      <div class="mt-8 pt-5 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-3 text-center sm:text-left">
+        <span class="text-[10px] tracking-[0.16em] uppercase text-white/30">Curadoria em Semijoias &amp; Acessórios</span>
+        <a href="https://evececidesignoficial.vercel.app/#bio" target="_blank" rel="noopener noreferrer" title="Design e desenvolvimento por Eve Design"
+           class="group inline-flex items-center gap-2 text-[10px] tracking-[0.2em] uppercase text-white/45 hover:text-white/90 transition-colors duration-300">
+          <span class="w-1 h-1 rotate-45 bg-maison-ouro/65 group-hover:bg-maison-ouro transition-colors"></span>
+          <span>Experiência digital por <strong class="font-medium text-white/65 group-hover:text-maison-ouroSuave transition-colors">Eve Design</strong></span>
+          <i class="fas fa-arrow-up-right-from-square text-[8px] opacity-55 group-hover:opacity-100 group-hover:text-maison-ouro transition-all"></i>
+        </a>
+      </div>
     </div>
   </footer>
 
-  <!-- SACOLA -->
-  <div id="cartOverlay" onclick="toggleCart()" class="fixed inset-0 z-[108] bg-black/45 hidden"></div>
-  <aside id="cartDrawer" class="fixed top-0 right-[-100%] w-full max-w-[400px] h-full bg-white z-[110] flex flex-col transition-all duration-300">
-    <div class="p-5 border-b flex justify-between items-center bg-maison-marfim">
-      <h3 class="font-serif text-2xl">Sua Sacola</h3>
-      <button type="button" onclick="toggleCart()" class="w-8 h-8 rounded-full bg-white border"><i class="fas fa-times text-xs"></i></button>
+  <button type="button" id="btnVoltarTopo" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" aria-label="Voltar ao topo" title="Voltar ao topo"
+          class="fixed right-4 bottom-24 lg:bottom-7 z-[65] w-10 h-10 rounded-full bg-white/95 hover:bg-maison-noir text-maison-noir hover:text-white border border-maison-borda shadow-card flex items-center justify-center opacity-0 pointer-events-none translate-y-2 transition-all duration-300">
+    <i class="fas fa-chevron-up text-xs"></i>
+  </button>
+
+  <!-- MENU INFERIOR MOBILE -->
+  <nav aria-label="Navegação mobile" class="lg:hidden fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-xl border-t border-maison-borda rounded-t-[1.5rem] shadow-[0_-8px_28px_rgba(28,22,23,0.10)] z-[80] px-2 pt-2.5 safe-bottom grid grid-cols-5 items-end overflow-visible">
+    <a href="#inicio" class="flex flex-col items-center py-1 text-maison-noir/75 hover:text-maison-rose transition">
+      <span class="w-7 h-7 inline-flex items-center justify-center"><i class="fas fa-house text-sm text-maison-rose"></i></span>
+      <span class="text-[9px] font-semibold uppercase tracking-wider">Início</span>
+    </a>
+    <a href="#colecoes" class="flex flex-col items-center py-1 text-maison-noir/75 hover:text-maison-rose transition">
+      <span class="w-7 h-7 inline-flex items-center justify-center"><i class="far fa-gem text-sm text-maison-rose"></i></span>
+      <span class="text-[9px] font-semibold uppercase tracking-wider">Coleção</span>
+    </a>
+    <button type="button" id="btnSacolaMobile" onclick="toggleCart()" class="flex flex-col items-center relative -mt-5 overflow-visible">
+      <span class="relative inline-flex items-center justify-center w-[52px] h-[52px] rounded-full bg-maison-noir text-white shadow-lg border-4 border-white overflow-visible">
+        <i class="fas fa-bag-shopping text-base"></i>
+        <span id="mobileCartCount" class="absolute -top-2.5 -right-2 z-40 min-w-[21px] h-[21px] px-1 rounded-full bg-maison-ouro text-white text-[10px] font-bold flex items-center justify-center border-2 border-white shadow pointer-events-none">0</span>
+      </span>
+      <span class="text-[9px] font-semibold uppercase tracking-wider text-maison-noir mt-0.5">Sacola</span>
+    </button>
+    <button type="button" onclick="filtrarFavoritosTopo()" class="flex flex-col items-center py-1 text-maison-noir/75 overflow-visible">
+      <span class="relative inline-flex items-center justify-center w-7 h-7 overflow-visible">
+        <i class="far fa-heart text-sm text-maison-rose"></i>
+        <span id="mobileFavCount" class="hidden absolute -top-2 -right-2.5 z-40 min-w-[18px] h-[18px] px-1 rounded-full bg-maison-rose text-white text-[9px] font-bold items-center justify-center border-2 border-white shadow pointer-events-none">0</span>
+      </span>
+      <span class="text-[9px] font-semibold uppercase tracking-wider">Desejos</span>
+    </button>
+    <button type="button" onclick="abrirModalCadastro()" class="flex flex-col items-center py-1 text-maison-noir/75 overflow-visible">
+      <span class="relative inline-flex items-center justify-center w-7 h-7 overflow-visible">
+        <i class="far fa-user text-sm text-maison-rose"></i>
+        <span id="mobileUserDot" class="hidden absolute -top-1.5 -right-2 z-40 w-4 h-4 rounded-full bg-emerald-600 text-white text-[7px] items-center justify-center border-2 border-white shadow pointer-events-none"><i class="fas fa-check"></i></span>
+      </span>
+      <span id="mobileUserLabel" class="text-[9px] font-semibold uppercase tracking-wider truncate max-w-[56px]">Perfil</span>
+    </button>
+  </nav>
+
+  <!-- MODAL DETALHES DA PEÇA -->
+  <div id="produtoModalOverlay" role="dialog" aria-modal="true" onclick="fecharModalProduto()"
+       class="fixed inset-0 z-[105] bg-maison-noir/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 opacity-0 pointer-events-none transition-all duration-200">
+    <div id="produtoModalBox" onclick="event.stopPropagation()"
+         class="bg-white rounded-[1.75rem] max-w-3xl w-full max-h-[90vh] overflow-hidden shadow-elevado border border-maison-borda scale-95 transition-transform duration-200 flex flex-col md:flex-row relative">
+      <button type="button" onclick="fecharModalProduto()" aria-label="Fechar detalhes da peça"
+              class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-white/95 hover:bg-maison-noir hover:text-white text-maison-noir border border-maison-borda flex items-center justify-center shadow-sm transition">
+        <i class="fas fa-times text-xs"></i>
+      </button>
+      <div class="md:w-1/2 bg-maison-marfim p-5 sm:p-6 flex flex-col justify-center items-center overflow-y-auto custom-scroll">
+        <div class="w-full aspect-square rounded-2xl overflow-hidden bg-white border border-maison-borda mb-3 relative group/img">
+          <img id="modalProdImgPrincipal" src="" alt="Peça selecionada" onclick="abrirZoom(this.src, event)" class="w-full h-full object-cover cursor-zoom-in transition duration-300 group-hover/img:scale-[1.02]" />
+          <span id="modalZoomHint" class="pointer-events-none absolute bottom-3 right-3 bg-maison-noir/70 text-white text-[9px] uppercase tracking-wider px-2.5 py-1 rounded-full backdrop-blur-sm opacity-80"><i class="fas fa-magnifying-glass-plus mr-1"></i> Ampliar</span>
+          <div id="modalProdSemFoto" class="hidden w-full h-full bg-maison-marfim flex flex-col items-center justify-center text-center p-6 gap-3.5">
+            <div class="w-14 h-14 rounded-full bg-white border border-maison-ouro/40 text-maison-ouro flex items-center justify-center text-xl"><i class="far fa-gem"></i></div>
+            <div>
+              <p class="font-serif font-semibold text-xl text-maison-noir">Fotografia sob consulta</p>
+              <p id="modalProdSemFotoSub" class="text-xs text-gray-500 mt-1 leading-relaxed">Solicite imagens ou vídeo detalhado desta peça diretamente pelo nosso WhatsApp.</p>
+            </div>
+            <button type="button" id="modalBtnPedirFoto" class="btn-refined bg-maison-noir hover:bg-maison-whatsapp text-white font-semibold px-6 py-3 rounded-full text-[11px] uppercase tracking-[0.16em] shadow-sm inline-flex items-center gap-2">
+              <i class="fab fa-whatsapp text-sm"></i> <span id="modalBtnPedirFotoTxt">Solicitar Imagens</span>
+            </button>
+          </div>
+        </div>
+        <div id="modalProdThumbs" class="flex gap-2 overflow-x-auto max-w-full py-1 no-scrollbar"></div>
+        <div id="modalProdVideo" class="hidden w-full mt-2"></div>
+      </div>
+      <div class="md:w-1/2 p-6 sm:p-8 overflow-y-auto custom-scroll flex flex-col justify-between gap-5">
+        <div>
+          <span id="modalProdCat" class="inline-block text-[10px] font-semibold uppercase tracking-[0.2em] text-maison-rose mb-2"></span>
+          <h3 id="modalProdNome" class="font-serif text-2xl sm:text-3xl font-medium text-maison-noir leading-tight mb-2.5"></h3>
+          <div class="flex items-center gap-1 text-xs text-maison-ouro mb-4">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span id="modalProdAval" class="text-gray-500 font-sans font-medium ml-1.5 text-[11px]"></span>
+          </div>
+          <p id="modalProdPreco" class="font-serif font-semibold text-3xl text-maison-noir mb-4"></p>
+          <p id="modalProdDesc" class="text-xs sm:text-sm text-gray-600 font-light leading-relaxed border-t border-b border-maison-borda py-4"></p>
+        </div>
+        <div class="flex flex-col gap-2.5">
+          <button type="button" id="modalBtnAdd" class="btn-refined w-full bg-maison-noir hover:bg-maison-rose text-white font-semibold py-3.5 rounded-full text-[11px] uppercase tracking-[0.18em] shadow-sm flex items-center justify-center gap-2">
+            <i class="fas fa-bag-shopping"></i> Adicionar à Sacola
+          </button>
+          <button type="button" id="modalBtnAvaliar" class="btn-refined w-full bg-maison-marfim hover:bg-maison-areia text-maison-noir border border-maison-borda font-semibold py-3 rounded-full text-[10px] uppercase tracking-[0.18em] flex items-center justify-center gap-1.5">
+            <i class="far fa-star text-maison-ouro"></i> Avaliar esta Peça
+          </button>
+        </div>
+      </div>
     </div>
-    <div id="cartItems" class="flex-1 overflow-y-auto p-5"></div>
-    <div class="p-5 bg-maison-marfim border-t space-y-3 safe-bottom">
-      <div class="flex justify-between font-semibold"><span>Subtotal</span><span id="totalText">R$ 0,00</span></div>
-      <button type="button" onclick="abrirCheckout()" class="w-full py-3.5 rounded-full bg-maison-noir text-white text-xs font-semibold uppercase tracking-wider">Finalizar Pedido</button>
+  </div>
+
+  <!-- MODAL ZOOM -->
+  <div id="zoomOverlay" role="dialog" aria-modal="true" onclick="fecharZoom()"
+       class="fixed inset-0 z-[160] bg-maison-noir/95 backdrop-blur-md flex items-center justify-center p-4 opacity-0 pointer-events-none transition-all duration-200">
+    <button type="button" onclick="fecharZoom()" aria-label="Fechar ampliação" class="absolute top-5 right-5 w-10 h-10 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition"><i class="fas fa-times"></i></button>
+    <img id="zoomImg" src="" alt="Ampliação da peça" onclick="event.stopPropagation()" class="max-w-full max-h-[88vh] object-contain rounded-xl shadow-2xl" />
+  </div>
+
+  <!-- MODAL AVALIAÇÃO -->
+  <div id="reviewOverlay" role="dialog" aria-modal="true" onclick="fecharReview()"
+       class="fixed inset-0 z-[130] bg-maison-noir/70 backdrop-blur-md flex items-center justify-center p-4 opacity-0 pointer-events-none transition-all duration-200">
+    <div onclick="event.stopPropagation()" class="bg-white rounded-[1.75rem] max-w-md w-full p-7 shadow-elevado border border-maison-borda text-center relative">
+      <button type="button" onclick="fecharReview()" aria-label="Fechar avaliação" class="absolute top-4 right-4 w-8 h-8 rounded-full bg-maison-marfim text-maison-noir flex items-center justify-center"><i class="fas fa-times text-xs"></i></button>
+      <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-maison-rose block mb-1">Sua Experiência</span>
+      <h3 class="font-serif text-2xl font-medium text-maison-noir">Avaliar Peça</h3>
+      <p id="reviewProductName" class="text-xs font-medium text-gray-500 mt-1 mb-4"></p>
+      <div id="starSelector" class="flex justify-center gap-2.5 text-2xl mb-5">
+        <i class="fas fa-star" onclick="selecionarEstrela(1)"></i>
+        <i class="fas fa-star" onclick="selecionarEstrela(2)"></i>
+        <i class="fas fa-star" onclick="selecionarEstrela(3)"></i>
+        <i class="fas fa-star" onclick="selecionarEstrela(4)"></i>
+        <i class="fas fa-star" onclick="selecionarEstrela(5)"></i>
+      </div>
+      <div class="space-y-3 text-left mb-5">
+        <input type="text" id="reviewNome" placeholder="Seu nome" class="w-full px-4 py-3 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white focus:border-maison-rose" />
+        <textarea id="txtReview" rows="3" placeholder="Compartilhe sua impressão sobre o acabamento e detalhes..." class="w-full px-4 py-3 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white focus:border-maison-rose"></textarea>
+      </div>
+      <button type="button" onclick="enviarAvaliacao()" class="btn-refined w-full bg-maison-noir hover:bg-maison-rose text-white font-semibold py-3.5 rounded-full text-[11px] uppercase tracking-[0.18em]">Publicar Avaliação</button>
+    </div>
+  </div>
+
+  <!-- SACOLA LATERAL -->
+  <div id="cartOverlay" onclick="toggleCart()" class="fixed inset-0 z-[108] bg-maison-noir/45 backdrop-blur-sm opacity-0 pointer-events-none transition-all duration-200"></div>
+  <aside id="cartDrawer" aria-label="Sacola de compras" class="fixed top-0 right-[-100%] w-full max-w-[400px] h-full bg-white z-[110] flex flex-col transition-all duration-300 shadow-elevado sm:rounded-l-[1.75rem] overflow-hidden">
+    <div class="p-6 border-b border-maison-borda flex justify-between items-center bg-maison-marfim">
+      <div>
+        <h3 class="font-serif font-semibold text-2xl text-maison-noir leading-none">Sua Sacola</h3>
+        <span id="cartSubInfo" class="text-[10px] uppercase tracking-[0.16em] text-gray-500 mt-1 block">0 peças selecionadas</span>
+      </div>
+      <button type="button" onclick="toggleCart()" aria-label="Fechar sacola" class="w-9 h-9 rounded-full bg-white text-maison-noir border border-maison-borda flex items-center justify-center hover:bg-maison-noir hover:text-white transition"><i class="fas fa-times text-xs"></i></button>
+    </div>
+    <div id="cartItems" class="flex-1 overflow-y-auto custom-scroll p-6"></div>
+    <div class="p-6 bg-maison-marfim border-t border-maison-borda space-y-4 safe-bottom">
+      <div class="flex justify-between items-baseline">
+        <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-gray-500">Subtotal</span>
+        <span id="totalText" class="font-serif text-2xl font-semibold text-maison-noir">R$ 0,00</span>
+      </div>
+      <button type="button" onclick="abrirCheckout()" class="btn-refined w-full bg-maison-noir hover:bg-maison-rose text-white font-semibold py-4 rounded-full text-[11px] uppercase tracking-[0.18em] shadow-sm flex items-center justify-center gap-2">
+        <span>Prosseguir para Finalização</span><i class="fas fa-arrow-right text-[10px]"></i>
+      </button>
     </div>
   </aside>
 
   <!-- CHECKOUT -->
-  <div id="checkoutOverlay" onclick="fecharCheckout()" class="fixed inset-0 z-[120] bg-black/70 hidden items-center justify-center p-4">
-    <div onclick="event.stopPropagation()" class="bg-white rounded-3xl max-w-lg w-full max-h-[90vh] overflow-y-auto p-6 space-y-3 text-xs">
-      <h3 class="font-serif text-2xl font-semibold">Finalizar Pedido</h3>
-      <input type="text" id="empresa_site" name="empresa_site" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
-      <input id="chkNome" placeholder="Nome completo *" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <input id="chkWhatsApp" oninput="mascaraWhatsApp(this)" placeholder="WhatsApp com DDD *" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <input id="chkEmail" placeholder="E-mail (opcional)" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <div class="grid grid-cols-3 gap-2">
-        <input id="chkCep" placeholder="CEP" class="col-span-2 px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-        <input id="chkNum" placeholder="Nº" class="px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
+  <div id="checkoutOverlay" role="dialog" aria-modal="true" onclick="fecharCheckout()"
+       class="fixed inset-0 z-[115] bg-maison-noir/75 backdrop-blur-md flex items-center justify-center p-3 sm:p-6 opacity-0 pointer-events-none transition-all duration-200">
+    <div onclick="event.stopPropagation()" class="bg-white rounded-[1.75rem] max-w-lg w-full max-h-[92vh] overflow-y-auto custom-scroll p-6 sm:p-7 shadow-elevado border border-maison-borda relative">
+      <button type="button" onclick="fecharCheckout()" aria-label="Fechar checkout" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-maison-marfim text-maison-noir flex items-center justify-center hover:bg-maison-noir hover:text-white transition"><i class="fas fa-times text-xs"></i></button>
+
+      <div id="chkEtapaFormulario" class="space-y-4">
+        <div class="pr-10">
+          <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-maison-rose block">Conclusão de Pedido</span>
+          <h3 class="font-serif text-3xl font-medium text-maison-noir">Resumo da Compra</h3>
+        </div>
+
+        <input type="text" id="empresa_site" name="empresa_site" tabindex="-1" autocomplete="off" class="hidden" aria-hidden="true" />
+
+        <div id="chkResumoPerfil" class="hidden bg-maison-marfim border border-maison-borda rounded-2xl p-4 space-y-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <div class="flex items-center gap-3 min-w-0">
+              <div id="chkAvatarIniciais" class="w-10 h-10 rounded-full bg-maison-noir text-white font-serif font-semibold text-sm flex items-center justify-center shrink-0"></div>
+              <div class="min-w-0">
+                <span class="text-[10px] font-semibold uppercase tracking-wider text-emerald-700"><i class="fas fa-check-circle mr-1"></i>Identificação confirmada</span>
+                <p id="chkResumoNomeWpp" class="text-xs sm:text-sm font-semibold text-maison-noir truncate"></p>
+              </div>
+            </div>
+            <button type="button" onclick="alternarEdicaoCheckout(true)" class="text-[11px] font-semibold text-maison-rose bg-white border border-maison-borda px-3.5 py-1.5 rounded-full shrink-0 hover:border-maison-rose transition">Editar</button>
+          </div>
+          <div id="chkResumoBoxEndereco" class="hidden text-[11px] text-gray-600 bg-white rounded-xl p-2.5 border border-maison-borda/70">
+            <i class="fas fa-location-dot text-maison-rose mr-1.5"></i><span id="chkResumoEndereco"></span>
+          </div>
+        </div>
+
+        <div id="chkCamposFormulario" class="space-y-3 bg-maison-marfim/70 border border-maison-borda rounded-2xl p-4">
+          <div class="flex items-center justify-between">
+            <span class="text-[10px] font-semibold uppercase tracking-[0.16em] text-maison-noir">Dados do Cliente</span>
+            <button type="button" id="btnFecharEdicaoChk" onclick="aplicarEdicaoCheckout()" class="hidden text-[11px] font-semibold text-emerald-700 hover:underline">Confirmar dados</button>
+          </div>
+          <div id="chkErroResumo" role="alert" class="hidden bg-red-50 border border-red-200 text-red-700 rounded-xl p-3 text-xs"></div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label for="chkNome" class="block text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-1">Nome Completo <span class="text-rose-600">*</span></label>
+              <input type="text" id="chkNome" placeholder="Ex: Maria Clara" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs sm:text-sm focus:outline-none focus:border-maison-rose" />
+            </div>
+            <div>
+              <label for="chkWhatsApp" class="block text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-1">WhatsApp com DDD <span class="text-rose-600">*</span></label>
+              <input type="tel" id="chkWhatsApp" oninput="mascaraWhatsApp(this)" maxlength="15" placeholder="(11) 99999-9999" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs sm:text-sm focus:outline-none focus:border-maison-rose" />
+            </div>
+          </div>
+          <button type="button" onclick="toggleCamposOpcionaisCheckout()" class="w-full py-2.5 px-3.5 rounded-xl bg-white hover:bg-maison-areia/50 border border-dashed border-maison-bordaRose text-[11px] font-medium text-maison-noir/80 flex items-center justify-between transition">
+            <span><i class="fas fa-location-dot text-maison-rose mr-1.5"></i>Informar endereço de entrega ou e-mail (opcional)</span>
+            <i id="iconeOpcionaisChk" class="fas fa-chevron-down text-[10px] text-maison-rose"></i>
+          </button>
+          <div id="chkCamposOpcionais" class="hidden space-y-2.5">
+            <input type="email" id="chkEmail" placeholder="E-mail (opcional)" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs sm:text-sm focus:outline-none focus:border-maison-rose" />
+            <div class="grid grid-cols-3 gap-2">
+              <input type="text" id="chkCep" maxlength="9" oninput="calcularFreteCheckout(this.value)" placeholder="CEP (opcional)" class="col-span-2 px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs sm:text-sm focus:outline-none focus:border-maison-rose" />
+              <input type="text" id="chkNum" placeholder="Nº" class="px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs sm:text-sm focus:outline-none focus:border-maison-rose" />
+            </div>
+            <input type="text" id="chkEndereco" placeholder="Logradouro, bairro e cidade (opcional)" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs sm:text-sm focus:outline-none focus:border-maison-rose" />
+            <input type="text" id="chkComplemento" placeholder="Complemento (opcional)" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs sm:text-sm focus:outline-none focus:border-maison-rose" />
+          </div>
+        </div>
+
+        <div class="bg-white border border-maison-borda rounded-2xl p-4">
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-[10px] font-semibold uppercase tracking-[0.18em] text-maison-rose">Peças Selecionadas</span>
+            <span id="chkQtdItensBadge" class="text-[11px] font-medium text-gray-500"></span>
+          </div>
+          <div id="chkItensResumo" class="space-y-1.5 max-h-28 overflow-y-auto custom-scroll text-xs"></div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label for="chkFrete" class="block text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-1">Modalidade de Entrega</label>
+            <select id="chkFrete" onchange="atualizarTotalCheckout()" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs font-medium text-maison-noir"></select>
+          </div>
+          <div>
+            <label for="chkPagamento" class="block text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-1">Forma de Pagamento</label>
+            <select id="chkPagamento" class="w-full px-3.5 py-2.5 rounded-xl bg-white border border-maison-borda text-xs font-medium text-maison-noir"></select>
+          </div>
+        </div>
+
+        <input type="text" id="chkObs" maxlength="160" placeholder="Observações adicionais (ex: embalagem para presente)"
+               class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border border-maison-borda text-xs focus:outline-none focus:bg-white focus:border-maison-rose" />
+
+        <div class="bg-maison-marfim rounded-2xl p-4 border border-maison-borda space-y-1.5 text-xs">
+          <div class="flex justify-between text-gray-600"><span>Subtotal</span><strong id="resSubtotal">R$ 0,00</strong></div>
+          <div class="flex justify-between text-gray-600"><span>Entrega</span><strong id="resFrete">R$ 0,00</strong></div>
+          <div class="flex justify-between items-baseline text-sm font-semibold text-maison-noir pt-2.5 border-t border-maison-borda"><span>Total</span><span id="resTotalFinal" class="font-serif text-xl font-semibold">R$ 0,00</span></div>
+        </div>
+
+        <button type="button" id="btnConfirmarPedido" onclick="finalizarCompra()"
+                class="btn-refined w-full bg-maison-whatsapp hover:bg-maison-whatsappHover text-white font-semibold py-4 rounded-full text-[11px] uppercase tracking-[0.18em] shadow-md flex items-center justify-center gap-2">
+          <i class="fab fa-whatsapp text-base"></i>
+          <span>Registrar Pedido na Planilha</span>
+        </button>
       </div>
-      <input id="chkEndereco" placeholder="Endereço" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <input id="chkComplemento" placeholder="Complemento" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <select id="chkFrete" onchange="atualizarTotalCheckout()" class="w-full px-3.5 py-2.5 rounded-xl bg-white border"></select>
-      <select id="chkPagamento" class="w-full px-3.5 py-2.5 rounded-xl bg-white border"></select>
-      <input id="chkObs" placeholder="Observações" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <div class="bg-maison-marfim p-3.5 rounded-2xl space-y-1">
-        <div class="flex justify-between"><span>Subtotal</span><strong id="resSubtotal">R$ 0,00</strong></div>
-        <div class="flex justify-between"><span>Entrega</span><strong id="resFrete">R$ 0,00</strong></div>
-        <div class="flex justify-between text-sm font-bold pt-1 border-t"><span>Total</span><span id="resTotalFinal">R$ 0,00</span></div>
+
+      <div id="chkEtapaSucesso" class="hidden text-center py-5 space-y-4">
+        <div class="w-16 h-16 rounded-full bg-emerald-50 text-maison-whatsapp border border-emerald-200 flex items-center justify-center mx-auto text-2xl"><i class="fas fa-check"></i></div>
+        <div>
+          <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-maison-rose block mb-1">Agradecemos a preferência</span>
+          <h3 class="font-serif text-3xl font-medium text-maison-noir">Pedido Registrado</h3>
+          <p id="chkStatusGravacao" class="text-xs text-gray-600 mt-1.5">Finalizando registro...</p>
+        </div>
+        <a id="btnAbrirZapPedidoFinal" href="#" target="_blank" rel="noopener noreferrer"
+           class="btn-refined w-full bg-maison-whatsapp hover:bg-maison-whatsappHover text-white font-semibold py-4 rounded-full text-[11px] uppercase tracking-[0.18em] shadow-md flex items-center justify-center gap-2">
+          <i class="fab fa-whatsapp text-base"></i><span>Abrir Atendimento no WhatsApp</span>
+        </a>
+        <button type="button" onclick="fecharCheckout()" class="w-full py-2.5 text-xs font-semibold uppercase tracking-wider text-gray-500 hover:text-maison-noir transition">Retornar ao Catálogo</button>
       </div>
-      <button type="button" id="btnConfirmarPedido" onclick="finalizarCompra()" class="w-full py-3.5 rounded-full bg-maison-whatsapp text-white font-semibold uppercase tracking-wider">Concluir via WhatsApp</button>
     </div>
   </div>
 
-  <!-- CONTA CLIENTE -->
-  <div id="cadastroOverlay" onclick="fecharModalCadastro()" class="fixed inset-0 z-[120] bg-black/70 hidden items-center justify-center p-4">
-    <div onclick="event.stopPropagation()" class="bg-white rounded-3xl max-w-md w-full p-6 space-y-3 text-xs">
-      <h3 class="font-serif text-2xl font-semibold">Minha Conta</h3>
-      <input id="cadNome" placeholder="Nome completo *" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <input id="cadWpp" oninput="mascaraWhatsApp(this)" placeholder="WhatsApp com DDD *" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <input id="cadEmail" placeholder="E-mail" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <input id="cadCep" placeholder="CEP" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <input id="cadEndereco" placeholder="Endereço" class="w-full px-3.5 py-2.5 rounded-xl bg-maison-marfim border" />
-      <button type="button" onclick="salvarCadastroCliente()" class="w-full py-3 rounded-full bg-maison-noir text-white font-semibold uppercase">Salvar Perfil</button>
+  <!-- MODAL CONTA CLIENTE (SEM LOGIN ADMIN) -->
+  <div id="cadastroOverlay" role="dialog" aria-modal="true" onclick="fecharModalCadastro()"
+       class="fixed inset-0 z-[112] bg-maison-noir/70 backdrop-blur-md flex items-center justify-center p-4 opacity-0 pointer-events-none transition-all duration-200">
+    <div id="cadastroModal" onclick="event.stopPropagation()"
+         class="bg-white rounded-[1.75rem] max-w-md w-full max-h-[90vh] overflow-y-auto custom-scroll p-6 sm:p-7 shadow-elevado border border-maison-borda scale-95 transition-transform duration-200 relative">
+      <button type="button" onclick="fecharModalCadastro()" aria-label="Fechar janela de conta" class="absolute top-4 right-4 z-10 w-8 h-8 rounded-full bg-maison-marfim text-maison-noir flex items-center justify-center hover:bg-maison-noir hover:text-white transition"><i class="fas fa-times text-xs"></i></button>
+
+      <div id="visaoPerfilLogado" class="hidden space-y-5">
+        <div class="flex items-center gap-3.5 pr-8">
+          <div id="perfilAvatar" class="w-[52px] h-[52px] rounded-full bg-maison-noir text-white font-serif font-semibold text-lg flex items-center justify-center shrink-0"></div>
+          <div class="min-w-0">
+            <span class="text-[10px] font-semibold uppercase tracking-wider text-emerald-700"><i class="fas fa-check-circle mr-1"></i>Conta ativa</span>
+            <h3 id="perfilNomeTitulo" class="font-serif text-2xl font-medium text-maison-noir truncate leading-tight"></h3>
+            <p id="perfilWppSub" class="text-xs text-gray-500 truncate"></p>
+          </div>
+        </div>
+        <div class="grid grid-cols-2 gap-1.5 bg-maison-marfim p-1 rounded-full border border-maison-borda">
+          <button type="button" id="tabPerfilDados" onclick="alternarAbaPerfil('dados')" class="py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider bg-maison-noir text-white">Meus Dados</button>
+          <button type="button" id="tabPerfilPedidos" onclick="alternarAbaPerfil('pedidos')" class="py-2 rounded-full text-[11px] font-semibold uppercase tracking-wider text-maison-noir">Pedidos (<span id="badgeQtdPedidosPerfil">0</span>)</button>
+        </div>
+        <div id="painelAbaDados" class="space-y-3.5">
+          <div class="bg-maison-marfim border border-maison-borda rounded-2xl p-4 space-y-2.5 text-xs">
+            <div><span class="block text-[10px] uppercase tracking-wider font-semibold text-gray-400">E-mail</span><span id="perfilEmailValor" class="font-medium text-maison-noir"></span></div>
+            <div class="pt-2.5 border-t border-maison-borda"><span class="block text-[10px] uppercase tracking-wider font-semibold text-gray-400">Endereço</span><span id="perfilEnderecoValor" class="font-medium text-maison-noir"></span></div>
+          </div>
+          <div class="grid grid-cols-2 gap-2.5">
+            <button type="button" onclick="abrirModalCadastro(true)" class="btn-refined py-3 rounded-full bg-maison-noir hover:bg-maison-rose text-white text-[11px] font-semibold uppercase tracking-wider">Editar Dados</button>
+            <button type="button" onclick="sairContaCliente()" class="btn-refined py-3 rounded-full bg-maison-marfim hover:bg-maison-areia text-maison-noir border border-maison-borda text-[11px] font-semibold uppercase tracking-wider">Alterar Conta</button>
+          </div>
+        </div>
+        <div id="painelAbaPedidos" class="hidden"><div id="listaPedidosPerfil" class="space-y-2.5 max-h-60 overflow-y-auto custom-scroll"></div></div>
+      </div>
+
+      <div id="conteudoModalCliente">
+        <div class="flex items-center justify-between pr-8 mb-1">
+          <span class="text-[10px] font-semibold uppercase tracking-[0.22em] text-maison-rose">Minha Conta</span>
+          <button type="button" id="btnVoltarPerfil" onclick="abrirModalCadastro()" class="hidden text-[11px] font-semibold text-maison-rose hover:underline">Voltar</button>
+        </div>
+        <h3 id="tituloFormPerfil" class="font-serif text-3xl font-medium text-maison-noir mb-1">Identificação</h3>
+        <p class="text-xs text-gray-500 font-light mb-5">Mantenha seus dados salvos para concluir pedidos com mais agilidade.</p>
+        <div id="cadErroResumo" role="alert" class="hidden mb-3.5 bg-red-50 border border-red-200 text-red-700 rounded-xl p-3 text-xs"></div>
+        <div class="space-y-3.5">
+          <div>
+            <label for="cadNome" class="block text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-1">Nome Completo <span class="text-rose-600">*</span></label>
+            <input type="text" id="cadNome" placeholder="Digite seu nome completo" class="w-full px-4 py-3 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white focus:border-maison-rose" />
+          </div>
+          <div>
+            <label for="cadWpp" class="block text-[10px] font-semibold uppercase tracking-wider text-gray-500 mb-1">WhatsApp com DDD <span class="text-rose-600">*</span></label>
+            <input type="tel" id="cadWpp" oninput="mascaraWhatsApp(this)" maxlength="15" placeholder="(11) 99999-9999" class="w-full px-4 py-3 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white focus:border-maison-rose" />
+          </div>
+          <button type="button" onclick="toggleCamposOpcionaisPerfil()" class="w-full py-2.5 px-3.5 rounded-xl bg-maison-marfim/70 border border-dashed border-maison-bordaRose text-[11px] font-medium text-maison-noir/80 flex items-center justify-between">
+            <span><i class="fas fa-location-dot text-maison-rose mr-1.5"></i>Endereço e e-mail (opcional)</span>
+            <i id="iconeOpcionaisCad" class="fas fa-chevron-down text-[10px] text-maison-rose"></i>
+          </button>
+          <div id="cadCamposOpcionais" class="hidden space-y-2.5">
+            <input type="email" id="cadEmail" placeholder="E-mail (opcional)" class="w-full px-4 py-2.5 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white" />
+            <div class="grid grid-cols-3 gap-2">
+              <input type="text" id="cadCep" maxlength="9" oninput="buscarCepPerfil(this.value)" placeholder="CEP (opcional)" class="col-span-2 px-4 py-2.5 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white" />
+              <input type="text" id="cadNum" placeholder="Nº" class="px-4 py-2.5 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white" />
+            </div>
+            <input type="text" id="cadEndereco" placeholder="Logradouro, bairro e cidade (opcional)" class="w-full px-4 py-2.5 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white" />
+            <input type="text" id="cadComplemento" placeholder="Complemento (opcional)" class="w-full px-4 py-2.5 rounded-xl bg-maison-marfim border border-maison-borda text-xs sm:text-sm focus:outline-none focus:bg-white" />
+          </div>
+          <button type="button" id="btnSalvarPerfil" onclick="salvarCadastroCliente()" class="btn-refined w-full bg-maison-noir hover:bg-maison-rose text-white font-semibold py-3.5 rounded-full text-[11px] uppercase tracking-[0.18em] shadow-sm flex items-center justify-center gap-2">
+            <i class="fas fa-check"></i><span>Salvar Perfil</span>
+          </button>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- POLÍTICA -->
-  <div id="politicaOverlay" onclick="fecharPolitica()" class="fixed inset-0 z-[130] bg-black/70 hidden items-center justify-center p-4">
-    <div onclick="event.stopPropagation()" class="bg-white rounded-3xl max-w-md w-full p-6 space-y-3 text-xs">
-      <h3 id="politicaTitulo" class="font-serif text-2xl font-semibold"></h3>
-      <div id="politicaConteudo" class="text-gray-600 space-y-2"></div>
-      <button type="button" onclick="fecharPolitica()" class="w-full py-2.5 rounded-full bg-maison-noir text-white font-semibold">Fechar</button>
+  <!-- MODAL POLÍTICAS -->
+  <div id="politicaOverlay" role="dialog" aria-modal="true" onclick="fecharPolitica()"
+       class="fixed inset-0 z-[135] bg-maison-noir/70 backdrop-blur-md flex items-center justify-center p-4 opacity-0 pointer-events-none transition-all duration-200">
+    <div id="politicaModal" onclick="event.stopPropagation()" class="bg-white rounded-[1.75rem] max-w-lg w-full max-h-[82vh] overflow-hidden shadow-elevado border border-maison-borda scale-95 transition-transform duration-200 flex flex-col">
+      <div class="p-5 bg-maison-marfim border-b border-maison-borda flex items-center justify-between">
+        <h3 id="politicaTitulo" class="font-serif text-2xl font-medium text-maison-noir"></h3>
+        <button type="button" onclick="fecharPolitica()" aria-label="Fechar política" class="w-8 h-8 rounded-full bg-white text-maison-noir border border-maison-borda flex items-center justify-center hover:bg-maison-noir hover:text-white transition"><i class="fas fa-times text-xs"></i></button>
+      </div>
+      <div id="politicaConteudo" class="p-6 overflow-y-auto custom-scroll text-xs sm:text-sm text-gray-600 leading-relaxed space-y-3"></div>
     </div>
   </div>
 
   <script>
-    const URL_WEBHOOK = "https://script.google.com/macros/s/AKfycbxVsDXuCfRq9KR5Rr1UmYZH7d4x2Z29eUVQJexi2f0aCrM5fu36smuRKEsKzOsbzO_3pQ/exec";
-    const URL_PRODUTOS_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQsHLQwahCT93jFYPbE2tlkjhusX0rtGzbaJ5UEGL2b7YX6TYbi8RqR8NEp6zjGz_t3Ez0YKVrUcX5R/pub?gid=0&single=true&output=csv";
-    const URL_CONFIG_CSV = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQsHLQwahCT93jFYPbE2tlkjhusX0rtGzbaJ5UEGL2b7YX6TYbi8RqR8NEp6zjGz_t3Ez0YKVrUcX5R/pub?gid=103&single=true&output=csv";
+    const URL_WEBHOOK_PADRAO = "https://script.google.com/macros/s/AKfycbxVsDXuCfRq9KR5Rr1UmYZH7d4x2Z29eUVQJexi2f0aCrM5fu36smuRKEsKzOsbzO_3pQ/exec";
+    const URL_PRODUTOS = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQsHLQwahCT93jFYPbE2tlkjhusX0rtGzbaJ5UEGL2b7YX6TYbi8RqR8NEp6zjGz_t3Ez0YKVrUcX5R/pub?gid=0&single=true&output=csv";
+    const URL_CONFIG = "https://docs.google.com/spreadsheets/d/e/2PACX-1vQsHLQwahCT93jFYPbE2tlkjhusX0rtGzbaJ5UEGL2b7YX6TYbi8RqR8NEp6zjGz_t3Ez0YKVrUcX5R/pub?gid=103&single=true&output=csv";
 
-    let produtosGlobais = [], categoriaAtual = 'todos', opcoesFrete = [], opcoesPagamento = [], numeroWhatsappLoja = '5511940286788';
-    let carrinho = JSON.parse(localStorage.getItem('jana_carrinho') || '[]');
-    let favoritos = JSON.parse(localStorage.getItem('jana_favoritos') || '[]');
-    let clienteLogado = JSON.parse(localStorage.getItem('jana_cliente') || 'null');
+    const TEXTOS_PADRAO = {
+      slogan: 'Sua essência em evidência',
+      heroEyebrow: 'Curadoria Exclusiva',
+      heroTituloHtml: 'A elegância atemporal que <em class="italic text-maison-roseSuave font-normal">conta a sua história</em>',
+      heroSubtitulo: 'Semijoias selecionadas com acabamento refinado para acompanhar cada ocasião com sofisticação, leveza e atendimento exclusivo.',
+      editorialTitulo: 'Detalhes que transformam presença em assinatura',
+      editorialTexto: 'Cada peça da nossa vitrine é escolhida criteriosamente para unir brilho duradouro, conforto e delicadeza em combinações versáteis.'
+    };
 
-    function esc(s) { return String(s || '').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#039;'); }
-    function brl(n) { return 'R$ ' + Number(n || 0).toFixed(2).replace('.', ','); }
-    function mascaraWhatsApp(i) {
-      let v = i.value.replace(/\D/g,'').slice(0,11);
+    let produtosGlobais = [];
+    let categoriaAtual = 'todos';
+    let carrinho = lerJSONStorage('jana_carrinho', []);
+    let favoritos = lerJSONStorage('jana_favoritos', []);
+    let clienteLogado = lerJSONStorage('jana_cliente', null);
+    let meusPedidos = lerJSONStorage('jana_meus_pedidos', []);
+    let avaliacoesLocais = lerJSONStorage('jana_avals', {});
+
+    let bannerSlides = [];
+    let bannerIndex = 0;
+    let bannerTimer = null;
+    let numeroWhatsappLoja = "5511940286788";
+    let opcoesFrete = [];
+    let opcoesPagamento = [];
+    let configDinamica = {};
+    let arrastouRecentemente = false;
+
+    document.addEventListener('contextmenu', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+    document.addEventListener('dragstart', e => { if (e.target.tagName === 'IMG') e.preventDefault(); });
+
+    function lerJSONStorage(chave, padrao) {
+      try { const v = localStorage.getItem(chave); return v ? JSON.parse(v) : padrao; } catch (e) { return padrao; }
+    }
+    function sanitizar(str) {
+      return String(str || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+    }
+    function normalizarChave(str) {
+      return String(str || "").trim().toUpperCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^A-Z0-9_]/g, '');
+    }
+    function isUrlImagemValida(url) {
+      const u = String(url || "").trim();
+      return /^https?:\/\//i.test(u) && !/link-da-foto|placeholder|exemplo|seu-link/i.test(u);
+    }
+    function formatarBRL(valor) {
+      return `R$ ${Number(valor || 0).toFixed(2).replace('.', ',')}`;
+    }
+    function mascaraWhatsApp(input) {
+      let v = String(input.value || '').replace(/\D/g, '').slice(0, 11);
       if (v.length > 10) v = v.replace(/^(\d{2})(\d{5})(\d{4})$/, '($1) $2-$3');
       else if (v.length > 6) v = v.replace(/^(\d{2})(\d{4})(\d{0,4})$/, '($1) $2-$3');
       else if (v.length > 2) v = v.replace(/^(\d{2})(\d{0,5})$/, '($1) $2');
-      i.value = v;
-    }
-    function notify(msg) {
-      const box = document.getElementById('containerNotificacoes');
-      const d = document.createElement('div');
-      d.className = 'bg-maison-noir text-white px-4 py-3 rounded-2xl text-xs font-medium shadow-lg';
-      d.textContent = msg;
-      box.appendChild(d);
-      setTimeout(() => d.remove(), 3200);
+      input.value = v;
     }
 
-    async function enviarPublico(tipo, dados) {
-      const payload = Object.assign({ acao: 'salvar', tipo, empresa_site: document.getElementById('empresa_site')?.value || '' }, dados);
-      const res = await fetch(URL_WEBHOOK, {
-        method: 'POST', redirect: 'follow',
-        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-        body: JSON.stringify(payload)
+    function atualizarBloqueioScroll() {
+      const overlays = ['produtoModalOverlay', 'zoomOverlay', 'reviewOverlay', 'checkoutOverlay', 'cadastroOverlay', 'politicaOverlay'];
+      const modalAberto = overlays.some(id => {
+        const el = document.getElementById(id);
+        return el && !el.classList.contains('pointer-events-none');
       });
-      return res.json();
+      const sacolaAberta = !document.getElementById('cartDrawer')?.classList.contains('right-[-100%]');
+      document.body.style.overflow = (modalAberto || sacolaAberta) ? 'hidden' : '';
+    }
+
+    function mostrarNotificacao(mensagem, tipo = 'sucesso') {
+      const container = document.getElementById('containerNotificacoes');
+      if (!container) return;
+      const estilos = {
+        sucesso: { icone: 'fa-check', cor: 'bg-emerald-50 text-emerald-700', borda: 'border-emerald-200' },
+        erro: { icone: 'fa-circle-exclamation', cor: 'bg-red-50 text-red-700', borda: 'border-red-200' },
+        aviso: { icone: 'fa-circle-info', cor: 'bg-maison-marfim text-maison-rose', borda: 'border-maison-bordaRose' }
+      }[tipo] || { icone: 'fa-check', cor: 'bg-maison-marfim text-maison-rose', borda: 'border-maison-borda' };
+
+      const d = document.createElement('div');
+      d.className = `bg-white/95 backdrop-blur-xl border ${estilos.borda} p-3.5 rounded-2xl shadow-elevado flex items-center gap-3 font-medium text-maison-noir text-xs pointer-events-auto transition-all duration-300`;
+      d.innerHTML = `<div class="w-8 h-8 rounded-full ${estilos.cor} flex items-center justify-center shrink-0"><i class="fas ${estilos.icone}"></i></div><span class="leading-snug">${sanitizar(mensagem)}</span>`;
+      container.appendChild(d);
+      setTimeout(() => { d.classList.add('opacity-0', '-translate-y-2'); setTimeout(() => d.remove(), 300); }, 3400);
+    }
+
+    function limparErroCampo(el) {
+      if (!el) return;
+      el.classList.remove('campo-erro');
+      const prox = el.nextElementSibling;
+      if (prox && prox.classList.contains('erro-campo-msg')) prox.remove();
+    }
+    function marcarErroCampo(el, msg) {
+      if (!el) return;
+      limparErroCampo(el);
+      el.classList.add('campo-erro');
+      const p = document.createElement('p');
+      p.className = 'erro-campo-msg';
+      p.innerHTML = `<i class="fas fa-circle-exclamation text-[10px]"></i><span>${sanitizar(msg)}</span>`;
+      el.insertAdjacentElement('afterend', p);
+    }
+    function limparErrosContainer(containerId, resumoId) {
+      const c = document.getElementById(containerId);
+      if (c) {
+        c.querySelectorAll('.campo-erro').forEach(limparErroCampo);
+        c.querySelectorAll('.erro-campo-msg').forEach(e => e.remove());
+      }
+      const r = document.getElementById(resumoId);
+      if (r) { r.classList.add('hidden'); r.innerHTML = ''; }
+    }
+    function validarCamposFormulario(regras, resumoId) {
+      const erros = [];
+      let primeiroEl = null;
+      regras.forEach(regra => {
+        const el = document.getElementById(regra.id);
+        if (!el) return;
+        limparErroCampo(el);
+        const val = String(el.value || '').trim();
+        let erroMsg = '';
+        if (regra.obrigatorio && !val) erroMsg = regra.msgVazio || `Informe ${regra.rotulo.toLowerCase()}.`;
+        else if (val) {
+          if (regra.minLen && val.length < regra.minLen) erroMsg = `Informe ${regra.rotulo.toLowerCase()} completo.`;
+          else if (regra.tipo === 'whatsapp' && val.replace(/\D/g, '').length < 10) erroMsg = 'Informe o WhatsApp completo com DDD.';
+          else if (regra.tipo === 'email' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) erroMsg = 'Informe um endereço de e-mail válido.';
+          else if (regra.tipo === 'cep' && val.replace(/\D/g, '').length !== 8) erroMsg = 'O CEP deve conter 8 dígitos.';
+        }
+        if (erroMsg) {
+          marcarErroCampo(el, erroMsg);
+          erros.push(regra.rotulo);
+          if (!primeiroEl) primeiroEl = el;
+        }
+      });
+      const resumo = document.getElementById(resumoId);
+      if (erros.length > 0) {
+        if (resumo) { resumo.innerHTML = `<strong>Campos pendentes:</strong> ${sanitizar(erros.join(' • '))}`; resumo.classList.remove('hidden'); }
+        if (primeiroEl) { primeiroEl.scrollIntoView({ behavior: 'smooth', block: 'center' }); setTimeout(() => primeiroEl.focus(), 150); }
+        mostrarNotificacao(`Verifique os campos: ${erros.join(', ')}.`, 'erro');
+        return false;
+      }
+      if (resumo) { resumo.classList.add('hidden'); resumo.innerHTML = ''; }
+      return true;
+    }
+    document.addEventListener('input', e => { if (e.target?.classList?.contains('campo-erro')) limparErroCampo(e.target); });
+
+    function capturarOrigemVisita() {
+      const salvo = sessionStorage.getItem('jana_origem');
+      if (salvo) return salvo;
+      const p = new URLSearchParams(window.location.search);
+      const utm = [p.get('utm_source'), p.get('utm_medium'), p.get('utm_campaign')].filter(Boolean).join(' / ');
+      let origem = utm;
+      if (!origem && document.referrer) { try { origem = new URL(document.referrer).hostname; } catch (e) {} }
+      origem = origem || 'Acesso Direto';
+      sessionStorage.setItem('jana_origem', origem);
+      return origem;
+    }
+
+    async function dispararWebhook(tipo, dados) {
+      const payload = Object.assign({
+        acao: 'salvar',
+        tipo,
+        origem: capturarOrigemVisita(),
+        empresa_site: document.getElementById('empresa_site')?.value || ''
+      }, dados);
+      try {
+        const res = await fetch(URL_WEBHOOK_PADRAO, {
+          method: 'POST', redirect: 'follow',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+        if (res.ok) return await res.json();
+        return { ok: false, erro: 'Falha na comunicação.' };
+      } catch (err) {
+        return { ok: false, erro: 'Falha na comunicação.' };
+      }
     }
 
     function registrarVisitaUnicaSessao() {
-      if (sessionStorage.getItem('jana_visita_ok')) return;
-      sessionStorage.setItem('jana_visita_ok', '1');
-      const p = new URLSearchParams(location.search);
-      const origem = [p.get('utm_source'), p.get('utm_medium')].filter(Boolean).join(' / ') || (document.referrer ? new URL(document.referrer).hostname : 'Acesso Direto');
-      const dispositivo = /Mobi|Android|iPhone/i.test(navigator.userAgent) ? 'Mobile' : 'Desktop';
-      enviarPublico('acesso', { origem, dispositivo, pagina: 'Catálogo' }).catch(() => {});
+      if (sessionStorage.getItem('jana_visita_registrada')) return;
+      sessionStorage.setItem('jana_visita_registrada', '1');
+      const dispositivo = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'Mobile' : 'Desktop';
+      dispararWebhook('acesso', { dispositivo, pagina: 'Catálogo' }).catch(() => {});
     }
 
-    function parseCsv(url) {
-      return new Promise(resolve => Papa.parse(url + '&_t=' + Date.now(), { download: true, header: true, skipEmptyLines: true, complete: r => resolve(r.data || []), error: () => resolve([]) }));
-    }
-
-    async function carregarDados() {
-      let configRows = [], prodRows = [];
+    async function buscarDadosTempoRealAppsScript() {
       try {
-        const res = await fetch(URL_WEBHOOK + '?acao=dados&_t=' + Date.now(), { redirect: 'follow' });
-        const json = await res.json();
-        if (json && json.ok) { configRows = json.config || []; prodRows = json.produtos || []; }
+        const res = await fetch(`${URL_WEBHOOK_PADRAO}?acao=dados&_t=${Date.now()}`, { method: 'GET', redirect: 'follow' });
+        if (res.ok) { const json = await res.json(); if (json && json.ok && (Array.isArray(json.config) || Array.isArray(json.produtos))) return json; }
       } catch (e) {}
-      if (!prodRows.length) prodRows = await parseCsv(URL_PRODUTOS_CSV);
-      if (!configRows.length) configRows = await parseCsv(URL_CONFIG_CSV);
+      return null;
+    }
 
-      opcoesFrete = []; opcoesPagamento = [];
-      configRows.forEach(r => {
-        const k = String(Object.values(r)[0] || '').trim().toUpperCase().replace(/[^A-Z0-9_]/g,'');
-        const v = String(Object.values(r)[1] || '').trim();
-        if (!k || !v) return;
-        if (k === 'AVISO_TOPO') { document.getElementById('topAviso').textContent = v; document.getElementById('barraAvisoTopo').classList.remove('hidden'); }
-        if (k === 'NOME_MARCA') { document.getElementById('brandTitle').textContent = v; document.querySelectorAll('.footer-brand-name').forEach(el => el.textContent = v); }
-        if (k === 'WHATSAPP_CONTATO') { const n = v.replace(/\D/g,''); if (n.length >= 10) numeroWhatsappLoja = n; }
-        if (k === 'OPCOES_PAGAMENTO') opcoesPagamento = v.split(/[,;|]/).map(s => s.trim()).filter(Boolean);
-        if (k === 'OPCOES_FRETE') opcoesFrete = v.split(/[,;\n]/).map(item => { const [n, p] = item.split(':'); return n ? { nome: n.trim(), valor: parseFloat(String(p||'0').replace(',','.')) || 0 } : null; }).filter(Boolean);
+    function puxarPlanilhaCSV(url) {
+      const urlFresh = url + (url.includes('?') ? '&' : '?') + "_nocache=" + Date.now();
+      return new Promise(resolve => {
+        Papa.parse(urlFresh, { download: true, header: true, skipEmptyLines: true, complete: res => resolve(res.data || []), error: () => resolve([]) });
+      });
+    }
+
+    function pegarValorPlanilha(obj, chavesValidas) {
+      for (let key in obj) {
+        const k = key.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '');
+        if (chavesValidas.includes(k)) return obj[key];
+      }
+      return '';
+    }
+
+    async function sincronizarComPlanilha() {
+      const dadosAoVivo = await buscarDadosTempoRealAppsScript();
+      if (dadosAoVivo) {
+        await carregarConfiguracoes(dadosAoVivo.config);
+        await carregarProdutos(dadosAoVivo.produtos);
+      } else {
+        await carregarConfiguracoes();
+        await carregarProdutos();
+      }
+    }
+
+    function resetarBlocosConfiguraveis() {
+      ['barraAvisoTopo', 'secaoEditorial', 'wrapImgSobreJana', 'cardGarantiaSobre', 'cardTrocasSobre', 'redes'].forEach(id => document.getElementById(id)?.classList.add('hidden'));
+      ['whatsapp', 'shopee', 'instagram'].forEach(tipo => {
+        document.querySelectorAll(`[data-config="${tipo}"]`).forEach(el => {
+          el.classList.add('hidden');
+          const disp = el.getAttribute('data-display');
+          if (disp) el.classList.remove(disp);
+        });
+      });
+      const wt = document.getElementById('wrapTextoSobreJana');
+      if (wt) { wt.classList.remove('lg:col-span-8'); wt.classList.add('lg:col-span-12'); }
+      document.getElementById('brandSlogan').innerText = TEXTOS_PADRAO.slogan;
+      document.getElementById('heroEyebrow').innerText = TEXTOS_PADRAO.heroEyebrow;
+      document.getElementById('heroTitulo').innerHTML = TEXTOS_PADRAO.heroTituloHtml;
+      document.getElementById('heroSubtitulo').innerText = TEXTOS_PADRAO.heroSubtitulo;
+      document.getElementById('editorialTitulo').innerText = TEXTOS_PADRAO.editorialTitulo;
+      document.getElementById('editorialTexto').innerText = TEXTOS_PADRAO.editorialTexto;
+    }
+
+    async function carregarConfiguracoes(dadosExternos = null) {
+      const dadosConfig = Array.isArray(dadosExternos) ? dadosExternos : await puxarPlanilhaCSV(URL_CONFIG);
+      let temCanal = false;
+      opcoesFrete = []; opcoesPagamento = []; configDinamica = {};
+      resetarBlocosConfiguraveis();
+
+      dadosConfig.forEach(row => {
+        const chaveBruta = (row['Parâmetro'] || row['Parametro'] || row['Chave'] || Object.values(row)[0] || '').trim();
+        const valor = (row['Valor'] || Object.values(row)[1] || '').trim();
+        if (!chaveBruta || !valor) return;
+        const chaveUpper = normalizarChave(chaveBruta);
+        if (/ADMIN|SENHA|TOKEN/.test(chaveUpper)) return;
+        configDinamica[chaveUpper] = valor;
+
+        if (chaveUpper === 'AVISO_TOPO') { document.getElementById('topAviso').innerText = valor; document.getElementById('barraAvisoTopo')?.classList.remove('hidden'); }
+        if (chaveUpper === 'NOME_MARCA') {
+          document.getElementById('brandTitle').innerText = valor;
+          document.getElementById('pageTitle').innerText = `${valor} | Semijoias & Acessórios`;
+          document.title = `${valor} | Semijoias & Acessórios`;
+          document.querySelectorAll('.footer-brand-name').forEach(el => el.innerText = valor);
+        }
+        if (chaveUpper === 'SLOGAN_MARCA') document.getElementById('brandSlogan').innerText = valor;
+        if (chaveUpper === 'HERO_EYEBROW') document.getElementById('heroEyebrow').innerText = valor;
+        if (chaveUpper === 'HERO_TITULO') document.getElementById('heroTitulo').innerText = valor;
+        if (chaveUpper === 'HERO_SUBTITULO') document.getElementById('heroSubtitulo').innerText = valor;
+        if (chaveUpper === 'EDITORIAL_TITULO') document.getElementById('editorialTitulo').innerText = valor;
+        if (chaveUpper === 'EDITORIAL_TEXTO') document.getElementById('editorialTexto').innerText = valor;
+        if (chaveUpper === 'LOGO_SITE' && isUrlImagemValida(valor)) {
+          document.querySelectorAll('[data-config="logo"]').forEach(el => el.src = valor);
+          document.getElementById('siteFavicon').href = valor;
+        }
+        if (chaveUpper === 'WHATSAPP_CONTATO' || chaveUpper === 'LINK_WHATSAPP') {
+          const num = valor.replace(/\D/g, '');
+          if (num.length >= 10) numeroWhatsappLoja = num;
+          const urlWpp = valor.startsWith('http') ? valor : `https://wa.me/${numeroWhatsappLoja}`;
+          document.querySelectorAll('[data-config="whatsapp"]').forEach(el => {
+            el.href = urlWpp; el.classList.remove('hidden');
+            const disp = el.getAttribute('data-display'); if (disp) el.classList.add(disp);
+          });
+          temCanal = true;
+        }
+        if (chaveUpper === 'LINK_INSTAGRAM' || chaveUpper === 'INSTAGRAM') {
+          const urlIg = /^https?:\/\//i.test(valor) ? valor : `https://instagram.com/${valor.replace(/^@/, '')}`;
+          document.querySelectorAll('[data-config="instagram"]').forEach(el => {
+            el.href = urlIg; el.classList.remove('hidden');
+            const disp = el.getAttribute('data-display'); if (disp) el.classList.add(disp);
+          });
+          temCanal = true;
+        }
+        if (chaveUpper === 'LINK_SHOPEE' && /^https?:\/\//i.test(valor)) {
+          document.querySelectorAll('[data-config="shopee"]').forEach(el => {
+            el.href = valor; el.classList.remove('hidden');
+            const disp = el.getAttribute('data-display'); if (disp) el.classList.add(disp);
+          });
+          temCanal = true;
+        }
+        if (chaveUpper === 'IMAGEM_SPLIT_BANNER' && isUrlImagemValida(valor)) {
+          document.getElementById('imgSplitBanner').src = valor;
+          document.getElementById('secaoEditorial')?.classList.remove('hidden');
+        }
+        if (chaveUpper === 'IMAGEM_SOBRE_JANA' && isUrlImagemValida(valor)) {
+          document.getElementById('imgSobreJana').src = valor;
+          document.getElementById('wrapImgSobreJana')?.classList.remove('hidden');
+          const wt = document.getElementById('wrapTextoSobreJana');
+          if (wt) { wt.classList.remove('lg:col-span-12'); wt.classList.add('lg:col-span-8'); }
+        }
+        if (chaveUpper === 'GARANTIA_BANHO') { document.getElementById('txtGarantiaSobre').innerText = valor; document.getElementById('cardGarantiaSobre')?.classList.remove('hidden'); }
+        if (chaveUpper === 'POLITICA_TROCAS') { document.getElementById('txtTrocasSobre').innerText = valor; document.getElementById('cardTrocasSobre')?.classList.remove('hidden'); }
+        if (chaveUpper === 'OPCOES_PAGAMENTO') opcoesPagamento = valor.split(/[,;|]/).map(s => s.trim()).filter(Boolean);
+        if (chaveUpper === 'OPCOES_FRETE') {
+          opcoesFrete = valor.split(/[,;\n]/).map(item => {
+            const [nome, precoRaw] = item.split(':').map(s => s.trim());
+            if (!nome) return null;
+            const precoNum = parseFloat(String(precoRaw || '0').replace(/[^\d.,]/g, '').replace(',', '.')) || 0;
+            return { nome, valor: precoNum };
+          }).filter(Boolean);
+        }
       });
 
-      produtosGlobais = prodRows.map((p, i) => {
-        const status = String(p.Status || p.status || '').trim().toUpperCase();
-        if (status === 'OCULTO' || status === 'INATIVO') return null;
-        const nome = String(p.Nome || p.nome || '').trim();
-        if (!nome) return null;
-        const fotos = [p.Imagem, p.Imagem2, p.Imagem3, p.Imagem4, p.Imagem5].map(u => String(u||'').trim()).filter(u => /^https?:\/\//i.test(u));
-        return { id: String(p.ID || p.id || (i + 1)), nome, categoria: String(p.Categoria || 'coleção').toLowerCase(), preco: parseFloat(String(p.Preco || '0').replace(/[^\d.,-]/g,'').replace(',','.')) || 0, fotos, avaliacoes: parseInt(p.Avaliacoes || '0', 10) || 0 };
-      }).filter(Boolean);
-
-      renderCategorias(); aplicarFiltros(); preencherSelectsCheckout();
+      if (temCanal) document.getElementById('redes')?.classList.remove('hidden');
+      const slidesBrutos = (configDinamica['BANNER_SLIDES'] || '').split(/[,;\n]/).map(s => s.trim()).filter(isUrlImagemValida);
+      if (slidesBrutos.length > 0) bannerSlides = slidesBrutos;
+      else if (isUrlImagemValida(configDinamica['IMAGEM_BANNER_HERO'])) bannerSlides = [configDinamica['IMAGEM_BANNER_HERO']];
+      else if (isUrlImagemValida(configDinamica['IMAGEM_SPLIT_BANNER'])) bannerSlides = [configDinamica['IMAGEM_SPLIT_BANNER']];
+      else bannerSlides = [];
+      renderizarHeroMidia();
+      aplicarOpcoesCheckoutDaPlanilha();
     }
 
-    function renderCategorias() {
-      const cats = ['todos', ...new Set(produtosGlobais.map(p => p.categoria))];
-      document.getElementById('categoryCircles').innerHTML = cats.map(c =>
-        `<button onclick="categoriaAtual='${esc(c)}';aplicarFiltros()" class="px-4 py-2 rounded-full text-xs font-semibold border ${categoriaAtual===c?'bg-maison-noir text-white':'bg-white'}">${esc(c === 'todos' ? 'Todas' : c)}</button>`
-      ).join('') + `<button onclick="categoriaAtual='favoritos';aplicarFiltros()" class="px-4 py-2 rounded-full text-xs font-semibold border bg-white">Desejos</button>`;
+    function renderizarHeroMidia() {
+      const col = document.getElementById('heroMidiaCol'), txtCol = document.getElementById('heroTextoCol'), track = document.getElementById('heroSlidesTrack'), dots = document.getElementById('heroSlidesDots'), prev = document.getElementById('heroPrevBtn'), next = document.getElementById('heroNextBtn');
+      if (!col || !track) return;
+      if (!bannerSlides.length) { col.classList.add('hidden'); if (txtCol) { txtCol.classList.remove('md:col-span-7'); txtCol.classList.add('md:col-span-12'); } return; }
+      col.classList.remove('hidden');
+      if (txtCol) { txtCol.classList.remove('md:col-span-12'); txtCol.classList.add('md:col-span-7'); }
+      track.innerHTML = bannerSlides.map((img, i) => `<img src="${sanitizar(img)}" alt="Destaque da coleção ${i + 1}" class="hero-slide absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${i === 0 ? 'opacity-100 z-10' : 'opacity-0 z-0'}" />`).join('');
+      if (bannerTimer) clearInterval(bannerTimer);
+      bannerIndex = 0;
+      const multi = bannerSlides.length > 1;
+      [prev, next].forEach(btn => { if (btn) { btn.classList.toggle('hidden', !multi); btn.classList.toggle('flex', multi); } });
+      if (multi && dots) {
+        dots.classList.remove('hidden');
+        dots.innerHTML = bannerSlides.map((_, i) => `<button type="button" onclick="irParaBanner(${i})" aria-label="Slide ${i + 1}" class="hero-dot w-2 h-2 rounded-full transition ${i === 0 ? 'bg-white scale-125' : 'bg-white/40'}"></button>`).join('');
+        bannerTimer = setInterval(() => moverBanner(1), 5500);
+      } else if (dots) dots.classList.add('hidden');
     }
 
-    function aplicarFiltros() {
-      const q = (document.getElementById('campoBusca').value || '').toLowerCase().trim();
-      let list = produtosGlobais.filter(p => (categoriaAtual === 'todos' || (categoriaAtual === 'favoritos' ? favoritos.includes(p.id) : p.categoria === categoriaAtual)) && (!q || p.nome.toLowerCase().includes(q)));
-      const ord = document.getElementById('selectOrdenacao').value;
-      if (ord === 'menor_preco') list.sort((a,b) => a.preco - b.preco);
-      if (ord === 'maior_preco') list.sort((a,b) => b.preco - a.preco);
-      if (ord === 'avaliacoes') list.sort((a,b) => b.avaliacoes - a.avaliacoes);
-      document.getElementById('contadorResultados').textContent = `${list.length} peças`;
-      document.getElementById('productGrid').innerHTML = list.map(p => `
-        <div class="surface-boutique rounded-3xl p-3 flex flex-col justify-between">
-          <div>
-            ${p.fotos[0] ? `<img src="${esc(p.fotos[0])}" alt="${esc(p.nome)}" class="w-full aspect-[4/5] object-cover rounded-2xl mb-3" />` : '<div class="w-full aspect-[4/5] rounded-2xl bg-maison-marfim mb-3 flex items-center justify-center"><i class="far fa-gem"></i></div>'}
-            <h3 class="font-serif text-lg font-semibold">${esc(p.nome)}</h3>
-            <p class="font-semibold text-sm mt-1">${brl(p.preco)}</p>
-          </div>
-          <div class="flex gap-2 mt-3">
-            <button onclick="addCarrinho('${esc(p.id)}')" class="flex-1 py-2.5 rounded-full bg-maison-noir text-white text-[11px] font-semibold">Adicionar</button>
-            <button onclick="toggleFav('${esc(p.id)}')" class="w-10 rounded-full border"><i class="${favoritos.includes(p.id)?'fas text-maison-rose':'far'} fa-heart"></i></button>
-          </div>
-        </div>`).join('');
+    function moverBanner(delta) {
+      if (!bannerSlides.length) return;
+      irParaBanner((bannerIndex + delta + bannerSlides.length) % bannerSlides.length);
     }
 
-    function toggleFav(id) {
-      const i = favoritos.indexOf(id);
-      if (i > -1) favoritos.splice(i,1); else favoritos.push(id);
-      localStorage.setItem('jana_favoritos', JSON.stringify(favoritos));
-      document.getElementById('favCountBadge').textContent = favoritos.length;
-      document.getElementById('favCountBadge').classList.toggle('hidden', !favoritos.length);
+    function irParaBanner(idx) {
+      const slides = document.querySelectorAll('.hero-slide'), dots = document.querySelectorAll('.hero-dot');
+      if (!slides.length) return;
+      bannerIndex = idx;
+      slides.forEach((s, i) => { s.classList.toggle('opacity-100', i === idx); s.classList.toggle('z-10', i === idx); s.classList.toggle('opacity-0', i !== idx); s.classList.toggle('z-0', i !== idx); });
+      dots.forEach((d, i) => { d.className = `hero-dot w-2 h-2 rounded-full transition ${i === idx ? 'bg-white scale-125' : 'bg-white/40'}`; });
+    }
+
+    function aplicarOpcoesCheckoutDaPlanilha() {
+      const selPag = document.getElementById('chkPagamento');
+      if (selPag) selPag.innerHTML = opcoesPagamento.length ? opcoesPagamento.map(op => `<option value="${sanitizar(op)}">${sanitizar(op)}</option>`).join('') : `<option value="Combinar no WhatsApp">Combinar no WhatsApp</option>`;
+      const selFrete = document.getElementById('chkFrete');
+      if (selFrete) selFrete.innerHTML = opcoesFrete.length ? opcoesFrete.map((f, idx) => `<option value="${idx}">${sanitizar(f.nome)} (${f.valor > 0 ? formatarBRL(f.valor) : 'Cortesia'})</option>`).join('') : `<option value="0">A combinar</option>`;
+    }
+
+    function obterFreteSelecionado() {
+      const idx = parseInt(document.getElementById('chkFrete')?.value || '0', 10);
+      return opcoesFrete[idx] || opcoesFrete[0] || { nome: 'A combinar', valor: 0 };
+    }
+
+    async function carregarProdutos(dadosExternos = null) {
+      const dadosProdutos = Array.isArray(dadosExternos) ? dadosExternos : await puxarPlanilhaCSV(URL_PRODUTOS);
+      produtosGlobais = [];
+      dadosProdutos.forEach((p, idx) => {
+        const status = String(pegarValorPlanilha(p, ['status', 'visibilidade']) || '').trim().toUpperCase();
+        if (status === 'OCULTO' || status === 'INATIVO') return;
+        const nome = pegarValorPlanilha(p, ['nome', 'titulo', 'produto']);
+        if (!nome) return;
+        const precoLimpo = String(pegarValorPlanilha(p, ['preco', 'valor'])).replace(/[^\d.,-]/g, '').replace(',', '.');
+        const arrayFotos = [];
+        for (let f = 1; f <= 5; f++) {
+          const sufixo = f === 1 ? '' : String(f);
+          const u = pegarValorPlanilha(p, ['imagem' + sufixo, 'foto' + sufixo, 'linkimagem' + sufixo]).trim();
+          if (isUrlImagemValida(u) && !arrayFotos.includes(u)) arrayFotos.push(u);
+        }
+        const idRaw = String(pegarValorPlanilha(p, ['id', 'codigo']) || (idx + 1)).trim();
+        const avalRaw = pegarValorPlanilha(p, ['avaliacoes', 'estrelas', 'avaliacao', 'nota', 'review']);
+        let avals = /^\d+$/.test(String(avalRaw).trim()) ? parseInt(avalRaw, 10) : 0;
+        if (avaliacoesLocais[idRaw]) avals += 1;
+        const catBruta = pegarValorPlanilha(p, ['categoria', 'tipo', 'colecao']).toLowerCase().trim();
+        const videoRaw = pegarValorPlanilha(p, ['video', 'linkvideo', 'urlvideo']).trim();
+        const descPlanilha = pegarValorPlanilha(p, ['descricao', 'explicacao', 'detalhes', 'sobre', 'texto']).trim();
+        produtosGlobais.push({
+          id: idRaw,
+          nome: sanitizar(nome),
+          nomeRaw: String(nome).trim(),
+          categoria: sanitizar(catBruta || 'coleção'),
+          preco: parseFloat(precoLimpo) || 0,
+          fotos: arrayFotos,
+          semFoto: arrayFotos.length === 0,
+          video: /^https?:\/\//i.test(videoRaw) ? videoRaw : '',
+          avaliacoes: avals,
+          destaque: sanitizar(pegarValorPlanilha(p, ['destaque']).toUpperCase().trim()),
+          descricao: sanitizar(descPlanilha)
+        });
+      });
+      processarCategoriasEDesenhar();
+    }
+
+    function obterImagemCategoriaDaConfig(cat) {
+      const compacta = 'IMG_CAT_' + normalizarChave(cat).replace(/_/g, ''), comUnderline = 'IMG_CAT_' + normalizarChave(cat);
+      for (const k in configDinamica) {
+        if (k === comUnderline || k === compacta || k.replace(/_/g, '') === compacta.replace(/_/g, '')) {
+          if (isUrlImagemValida(configDinamica[k])) return configDinamica[k];
+        }
+      }
+      return '';
+    }
+
+    function processarCategoriasEDesenhar() {
+      const container = document.getElementById('categoryCircles');
+      if (!container) return;
+      const primeiroComFoto = produtosGlobais.find(p => p.fotos.length > 0);
+      const fotoTodos = isUrlImagemValida(configDinamica['IMG_CAT_TODOS']) ? configDinamica['IMG_CAT_TODOS'] : (primeiroComFoto?.fotos[0] || 'https://placehold.co/200x200/FAF7F4/A66871?text=Colecao');
+      let html = `<button type="button" class="flex flex-col items-center gap-2 flex-shrink-0 group" data-cat="todos" onclick="filtrarCategoria('todos', this)"><div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full p-0.5 border-2 border-maison-noir bg-white shadow-sm cat-borda overflow-hidden transition"><img src="${sanitizar(fotoTodos)}" class="w-full h-full rounded-full object-cover group-hover:scale-105 transition duration-300" alt="Todas as peças" /></div><span class="text-[10px] font-semibold uppercase tracking-[0.14em] text-maison-noir">Todas</span></button>`;
+      [...new Set(produtosGlobais.map(p => p.categoria).filter(c => c && c !== 'geral'))].forEach(cat => {
+        const prod = produtosGlobais.find(p => p.categoria === cat && p.fotos.length > 0);
+        const foto = obterImagemCategoriaDaConfig(cat) || (prod ? prod.fotos[0] : fotoTodos);
+        const nomeF = cat.charAt(0).toUpperCase() + cat.slice(1);
+        html += `<button type="button" class="flex flex-col items-center gap-2 flex-shrink-0 group" data-cat="${sanitizar(cat)}" onclick="filtrarCategoria('${sanitizar(cat)}', this)"><div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full p-0.5 border-2 border-transparent bg-white shadow-sm group-hover:border-maison-roseSuave cat-borda overflow-hidden transition"><img src="${sanitizar(foto)}" class="w-full h-full rounded-full object-cover group-hover:scale-105 transition duration-300" alt="${sanitizar(nomeF)}" /></div><span class="text-[10px] font-medium uppercase tracking-[0.14em] text-gray-500 group-hover:text-maison-noir transition">${sanitizar(nomeF)}</span></button>`;
+      });
+      html += `<button type="button" id="btnCatFavoritos" class="flex flex-col items-center gap-2 flex-shrink-0 group" data-cat="favoritos" onclick="filtrarCategoria('favoritos', this)"><div class="w-14 h-14 sm:w-16 sm:h-16 rounded-full p-0.5 border-2 border-transparent bg-maison-marfim shadow-sm group-hover:border-maison-roseSuave cat-borda flex items-center justify-center transition"><i class="far fa-heart text-base text-maison-rose group-hover:scale-110 transition"></i></div><span class="text-[10px] font-medium uppercase tracking-[0.14em] text-gray-500 group-hover:text-maison-noir transition">Desejos</span></button>`;
+      container.innerHTML = html;
       aplicarFiltros();
     }
-    function filtrarFavoritosTopo() { categoriaAtual = 'favoritos'; aplicarFiltros(); }
 
-    function addCarrinho(id) {
-      const p = produtosGlobais.find(x => x.id === id); if (!p) return;
-      const ex = carrinho.find(c => c.id === id);
-      if (ex) ex.qtd++; else carrinho.push({ id: p.id, nome: p.nome, preco: p.preco, qtd: 1 });
-      localStorage.setItem('jana_carrinho', JSON.stringify(carrinho));
-      atualizarCarrinho(); notify('Adicionada à sacola.');
-    }
-    function atualizarCarrinho() {
-      const qtd = carrinho.reduce((a,b) => a + b.qtd, 0);
-      const sub = carrinho.reduce((a,b) => a + b.preco * b.qtd, 0);
-      document.getElementById('cartCount').textContent = qtd;
-      document.getElementById('totalText').textContent = brl(sub);
-      document.getElementById('cartItems').innerHTML = carrinho.length
-        ? carrinho.map(c => `<div class="flex justify-between items-center py-2 border-b text-xs"><span>${c.qtd}x ${esc(c.nome)}</span><strong>${brl(c.preco*c.qtd)}</strong></div>`).join('')
-        : '<p class="text-xs text-gray-400 text-center py-10">Sacola vazia.</p>';
-    }
-    function toggleCart() {
-      const d = document.getElementById('cartDrawer'), o = document.getElementById('cartOverlay');
-      const abrir = d.classList.contains('right-[-100%]');
-      d.classList.toggle('right-[-100%]', !abrir); d.classList.toggle('right-0', abrir);
-      o.classList.toggle('hidden', !abrir);
-    }
-    function preencherSelectsCheckout() {
-      document.getElementById('chkFrete').innerHTML = (opcoesFrete.length ? opcoesFrete : [{ nome: 'A combinar', valor: 0 }]).map((f,i) => `<option value="${i}">${esc(f.nome)} (${f.valor?brl(f.valor):'Cortesia'})</option>`).join('');
-      document.getElementById('chkPagamento').innerHTML = (opcoesPagamento.length ? opcoesPagamento : ['PIX','Cartão']).map(p => `<option>${esc(p)}</option>`).join('');
-      atualizarTotalCheckout();
-    }
-    function atualizarTotalCheckout() {
-      const sub = carrinho.reduce((a,b) => a + b.preco * b.qtd, 0);
-      const f = opcoesFrete[parseInt(document.getElementById('chkFrete').value || '0', 10)] || { valor: 0 };
-      document.getElementById('resSubtotal').textContent = brl(sub);
-      document.getElementById('resFrete').textContent = f.valor ? brl(f.valor) : 'Cortesia';
-      document.getElementById('resTotalFinal').textContent = brl(sub + f.valor);
-    }
-    function abrirCheckout() { if (!carrinho.length) return; toggleCart(); preencherSelectsCheckout(); const m = document.getElementById('checkoutOverlay'); m.classList.remove('hidden'); m.classList.add('flex'); }
-    function fecharCheckout() { const m = document.getElementById('checkoutOverlay'); m.classList.add('hidden'); m.classList.remove('flex'); }
+    function obterNomeMarcaAtual() { return String(configDinamica['NOME_MARCA'] || 'Jana Charmisse').trim(); }
 
-    async function finalizarCompra() {
-      const nome = document.getElementById('chkNome').value.trim(), whatsapp = document.getElementById('chkWhatsApp').value.trim();
-      if (!nome || whatsapp.replace(/\D/g,'').length < 10) { notify('Informe nome e WhatsApp.'); return; }
-      const itens = carrinho.map(c => ({ id: c.id, qtd: c.qtd }));
-      const freteIdx = parseInt(document.getElementById('chkFrete').value || '0', 10);
-      const pagamento = document.getElementById('chkPagamento').value;
-      const obs = document.getElementById('chkObs').value.trim();
-      const resp = await enviarPublico('pedido', { nome, whatsapp, email: document.getElementById('chkEmail').value.trim(), cep: document.getElementById('chkCep').value.trim(), numero: document.getElementById('chkNum').value.trim(), endereco: document.getElementById('chkEndereco').value.trim(), complemento: document.getElementById('chkComplemento').value.trim(), itens, freteIdx, pagamento, obs });
-      const msg = `Pedido Jana Charmisse (${resp?.id || ''}) - Cliente: ${nome} - Total estimado: ${document.getElementById('resTotalFinal').textContent}`;
-      window.open(`https://wa.me/${numeroWhatsappLoja}?text=${encodeURIComponent(msg)}`, '_blank');
-      carrinho = []; localStorage.removeItem('jana_carrinho'); atualizarCarrinho(); fecharCheckout();
+    function pedirFotoWhatsApp(id, event) {
+      if (event) { event.stopPropagation(); event.preventDefault(); }
+      const p = produtosGlobais.find(item => String(item.id) === String(id));
+      if (!p) return;
+      const marca = obterNomeMarcaAtual(), nomePeca = p.nomeRaw || p.nome;
+      const msg = `Olá! Tenho interesse nesta peça da *${marca}* e gostaria de receber fotografias ou vídeo com mais detalhes:\n\n• *Peça:* ${nomePeca}\n• *Valor:* ${formatarBRL(p.preco)}\n• *Referência:* #${p.id}` + (clienteLogado?.nome ? `\n• *Cliente:* ${clienteLogado.nome}` : '');
+      dispararWebhook('pedir_foto', {
+        nome: clienteLogado?.nome || 'Visitante do Site',
+        whatsapp: clienteLogado?.wpp || '',
+        produto: `${nomePeca} (#${p.id})`
+      }).then(r => {
+        mostrarNotificacao(r && r.ok ? `Solicitação registrada (${r.id}).` : 'Solicitação enviada para registro.', r && r.ok ? 'sucesso' : 'aviso');
+      });
     }
 
-    function abrirModalCadastro() { const m = document.getElementById('cadastroOverlay'); m.classList.remove('hidden'); m.classList.add('flex'); }
-    function fecharModalCadastro() { const m = document.getElementById('cadastroOverlay'); m.classList.add('hidden'); m.classList.remove('flex'); }
-    async function salvarCadastroCliente() {
-      const nome = document.getElementById('cadNome').value.trim(), wpp = document.getElementById('cadWpp').value.trim();
-      if (!nome || wpp.replace(/\D/g,'').length < 10) return;
-      clienteLogado = { nome, wpp }; localStorage.setItem('jana_cliente', JSON.stringify(clienteLogado));
-      document.getElementById('navUserGreeting').textContent = 'Olá, ' + nome.split(' ')[0];
-      await enviarPublico('cadastro', { nome, whatsapp: wpp, email: document.getElementById('cadEmail').value.trim(), cep: document.getElementById('cadCep').value.trim(), endereco: document.getElementById('cadEndereco').value.trim() });
-      fecharModalCadastro(); notify('Perfil salvo.');
+    function renderChipsFiltro() {
+      const box = document.getElementById('barraFiltrosAtivos');
+      if (!box) return;
+      const termo = (document.getElementById('campoBusca')?.value || '').trim();
+      const chips = [];
+      if (categoriaAtual !== 'todos') chips.push(`<button type="button" onclick="limparBusca()" class="px-3 py-1 rounded-full bg-maison-noir text-white text-[10px] font-semibold uppercase tracking-wider">Categoria: ${sanitizar(categoriaAtual)} <i class="fas fa-times ml-1"></i></button>`);
+      if (termo) chips.push(`<button type="button" onclick="document.getElementById('campoBusca').value='';aplicarFiltros();" class="px-3 py-1 rounded-full bg-maison-rose text-white text-[10px] font-semibold uppercase tracking-wider">Busca: "${sanitizar(termo)}" <i class="fas fa-times ml-1"></i></button>`);
+      box.innerHTML = chips.join('');
+      box.classList.toggle('hidden', chips.length === 0);
+      box.classList.toggle('flex', chips.length > 0);
     }
 
-    function abrirPolitica(k) {
-      const map = {
-        trocas: ['Trocas e Garantias', '<p>Consulte condições de troca e garantia pelo WhatsApp oficial.</p>'],
-        privacidade: ['Política de Privacidade (LGPD)', '<p>Coletamos apenas nome, WhatsApp e dados necessários para atendimento e entrega. Não registramos IP e você pode solicitar exclusão pelo atendimento.</p>'],
-        termos: ['Cuidados com as Peças', '<p>Evite contato com perfumes, água do mar e piscina.</p>']
-      };
-      document.getElementById('politicaTitulo').textContent = map[k][0];
-      document.getElementById('politicaConteudo').innerHTML = map[k][1];
-      const m = document.getElementById('politicaOverlay'); m.classList.remove('hidden'); m.classList.add('flex');
+    function renderProdutosLoop(lista) {
+      renderChipsFiltro();
+      const grid = document.getElementById('productGrid');
+      if (!grid) return;
+      grid.innerHTML = '';
+      if (!lista.length) {
+        document.getElementById('semResultados')?.classList.remove('hidden');
+        document.getElementById('contadorResultados').innerText = '0 peças encontradas';
+        return;
+      }
+      document.getElementById('semResultados')?.classList.add('hidden');
+      lista.forEach((p, idx) => {
+        const isFav = favoritos.includes(p.id);
+        const idSafe = sanitizar(p.id);
+        const badge = p.destaque === 'SIM' ? `<span class="absolute top-3 left-3 bg-maison-noir/90 backdrop-blur-sm text-white text-[8px] font-semibold uppercase tracking-[0.18em] px-2.5 py-1 rounded-full z-10 pointer-events-none border border-white/10">Destaque</span>` : '';
+        const btnFav = `<button type="button" id="heart_${idSafe}" onclick="toggleFavorito('${idSafe}', event)" aria-label="Salvar nos desejos" class="absolute top-3 right-3 bg-white/90 hover:bg-white w-8 h-8 rounded-full flex items-center justify-center shadow-sm z-20 border border-maison-borda transition"><i class="${isFav ? 'fas text-maison-rose' : 'far text-maison-noir'} fa-heart text-xs"></i></button>`;
+        let midiaHtml = '';
+        if (p.semFoto) {
+          midiaHtml = `<div class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-gradient-to-b from-maison-marfim to-maison-areia mb-3.5 border border-maison-borda flex flex-col items-center justify-center text-center p-4 gap-2.5">${badge}${btnFav}<div class="w-11 h-11 rounded-full bg-white border border-maison-ouro/40 text-maison-ouro flex items-center justify-center text-base shadow-sm"><i class="far fa-gem"></i></div><div class="space-y-0.5"><p class="font-serif font-semibold text-sm sm:text-base text-maison-noir leading-tight">Fotografia sob consulta</p><p class="text-[10px] text-gray-500 leading-snug">Solicite imagens reais desta peça</p></div><button type="button" onclick="pedirFotoWhatsApp('${idSafe}', event)" class="btn-refined bg-maison-noir hover:bg-maison-whatsapp text-white font-semibold px-3.5 py-2 rounded-full text-[9px] sm:text-[10px] uppercase tracking-[0.14em] shadow-sm inline-flex items-center gap-1.5 z-20"><i class="fab fa-whatsapp text-xs"></i><span>Solicitar Fotos</span></button></div>`;
+        } else {
+          const imgs = p.fotos.map(f => `<img src="${sanitizar(f)}" draggable="false" alt="${p.nome}" class="w-full h-full object-cover flex-shrink-0 transition duration-500 group-hover/card:scale-[1.04]" loading="lazy" />`).join('');
+          const setas = p.fotos.length > 1 ? `<button type="button" onclick="moverCarrossel('${idSafe}', -1, event)" aria-label="Foto anterior" class="hidden sm:flex absolute left-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white/90 text-maison-noir items-center justify-center opacity-0 group-hover/carro:opacity-100 transition z-20 shadow-sm"><i class="fas fa-chevron-left text-[10px]"></i></button><button type="button" onclick="moverCarrossel('${idSafe}', 1, event)" aria-label="Próxima foto" class="hidden sm:flex absolute right-2 top-1/2 -translate-y-1/2 w-7 h-7 rounded-full bg-white/90 text-maison-noir items-center justify-center opacity-0 group-hover/carro:opacity-100 transition z-20 shadow-sm"><i class="fas fa-chevron-right text-[10px]"></i></button><div class="absolute bottom-2.5 left-0 w-full flex justify-center gap-1.5 z-20 pointer-events-none">${p.fotos.map((_, i) => `<div id="dot_${idSafe}_${i}" class="w-1.5 h-1.5 rounded-full transition ${i === 0 ? 'bg-white scale-125 shadow' : 'bg-white/50'}"></div>`).join('')}</div>` : '';
+          midiaHtml = `<div class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-maison-areia mb-3.5 border border-maison-borda group/carro cursor-pointer" style="touch-action: pan-y;" onmousedown="iniciarArrasto(event, '${idSafe}')" onmousemove="moverArrasto(event, '${idSafe}')" onmouseup="fimArrasto(event, '${idSafe}')" ontouchstart="iniciarArrasto(event, '${idSafe}')" ontouchmove="moverArrasto(event, '${idSafe}')" ontouchend="fimArrasto(event, '${idSafe}')">${badge}${btnFav}<div id="track_${idSafe}" class="flex w-full h-full transition-transform duration-300" data-total="${p.fotos.length}" data-atual="0" style="transform: translateX(0%);">${imgs}</div>${setas}</div>`;
+        }
+        const card = document.createElement('div');
+        card.className = "surface-boutique product-card anim-card-in group/card p-3 sm:p-4 rounded-[1.5rem] flex flex-col justify-between cursor-pointer";
+        card.style.animationDelay = `${Math.min(idx * 35, 280)}ms`;
+        card.onclick = () => { if (!arrastouRecentemente) abrirModalProduto(p.id); };
+        card.innerHTML = `<div>${midiaHtml}<span class="block text-[9px] font-semibold uppercase tracking-[0.18em] text-maison-rose/90 mb-1 truncate">${p.categoria}</span><h3 class="font-serif font-semibold text-base sm:text-lg text-maison-noir line-clamp-2 leading-snug mb-1.5 group-hover/card:text-maison-rose transition-colors">${p.nome}</h3><div class="flex items-center justify-between gap-1 mb-2.5 text-[10px]"><span class="text-maison-ouro"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> <span id="cont_aval_${idSafe}" class="text-gray-400 font-medium">${p.avaliacoes > 0 ? '(' + p.avaliacoes + ')' : '(0)'}</span></span><button type="button" onclick="abrirAvaliacaoProduto('${idSafe}', event)" class="text-gray-500 hover:text-maison-rose font-medium underline underline-offset-2 transition">Avaliar</button></div></div><div class="pt-2.5 border-t border-maison-borda"><p class="font-serif font-semibold text-xl sm:text-2xl text-maison-noir mb-2.5">${formatarBRL(p.preco)}</p><button type="button" onclick="addCarrinho('${idSafe}', event)" class="btn-refined w-full bg-maison-noir hover:bg-maison-rose text-white font-semibold py-2.5 sm:py-3 rounded-full text-[10px] uppercase tracking-[0.16em] flex items-center justify-center gap-1.5"><i class="fas fa-bag-shopping text-[10px]"></i><span>Adicionar</span></button></div>`;
+        grid.appendChild(card);
+      });
+      document.getElementById('contadorResultados').innerText = `${lista.length} ${lista.length === 1 ? 'peça disponível' : 'peças disponíveis'}`;
     }
-    function fecharPolitica() { const m = document.getElementById('politicaOverlay'); m.classList.add('hidden'); m.classList.remove('flex'); }
 
-    document.addEventListener('DOMContentLoaded', () => {
-      document.getElementById('anoAtualFooter').textContent = new Date().getFullYear();
-      if (clienteLogado?.nome) document.getElementById('navUserGreeting').textContent = 'Olá, ' + clienteLogado.nome.split(' ')[0];
-      atualizarCarrinho(); registrarVisitaUnicaSessao(); carregarDados();
-    });
-  </script>
-</body>
-</html>
+    function abrirModalProduto(id) {
+      const p = produtosGlobais.find(item => String(item.id) === String(id));
+      if (!p) return;
+      document.getElementById('modalProdCat').innerText = p.categoria;
+      document.getElementById('modalProdNome').innerText = p.nome;
+      document.getElementById('modalProdAval').innerText = p.avaliacoes > 0 ? `(${p.avaliacoes} avaliações)` : `(Seja a primeira a avaliar)`;
+      document.getElementById('modalProdPreco').innerText = formatarBRL(p.preco);
+      document.getElementById('modalProdDesc').innerText = p.descricao || `Peça selecionada pela curadoria ${obterNomeMarcaAtual()}, com acabamento refinado e brilho duradouro.`;
+      const imgMain = document.getElementById('modalProdImgPrincipal'), zoomHint = document.getElementById('modalZoomHint'), boxSemFoto = document.getElementById('modalProdSemFoto'), thumbs = document.getElementById('modalProdThumbs');
+      if (p.semFoto) {
+        document.getElementById('modalProdSemFotoSub').innerText = 'Solicite imagens ou vídeo detalhado desta peça diretamente pelo nosso WhatsApp 
